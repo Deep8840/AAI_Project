@@ -1,0 +1,905 @@
+The Partnership Act, 1932
+Preamble
+An Act to define and amend the law relating to partnership.
+CHAPTER I: PRELIMINARY
+Section 1: Short title, extent and commencement.
+Specifies the Act's official title as "The Indian Partnership Act, 1932." It extends to the whole of India except the State of Jammu and Kashmir. The Act came into force on October 1, 1932, with the exception of Section 69 (Effect of Non-Registration), which became effective on October 1, 1933.
+Section 2: Definitions.
+Defines key terms for the Act. "Act of a firm" refers to any act or omission by partners that creates a legal right enforceable by or against the firm. "Business" is broadly defined to include every trade, occupation, and profession. "Third party" means any person who is not a partner in the firm.
+Section 3: Application of provisions of Act IX of 1872.
+Clarifies that the unrepealed provisions of the Indian Contract Act, 1872, will continue to apply to partnership firms, provided they are not inconsistent with the express provisions of this Partnership Act.
+Section 4: Definition of "Partnership", "Partner", "Firm" and "Firm-Name".
+Provides the foundational definitions. "Partnership" is the relation between persons who have agreed to share the profits of a business carried on by all or any of them acting for all. The individuals are called "partners," their collective body is a "firm," and the name under which they operate is the "firm-name."
+Section 5: Partnership not created by status.
+Establishes that a partnership arises from a contract, not by operation of law or status. It specifically excludes members of a Hindu Undivided Family (HUF) or a Burmese Buddhist husband and wife carrying on a family business from being considered partners merely by their status.
+Section 6: Mode of determining existence of partnership.
+States that the existence of a partnership must be determined by the "real relation between the parties," considering all relevant facts. It clarifies that sharing profits from a joint property does not in itself create a partnership, nor does the receipt of a share of business profits by a lender, employee, or the widow of a deceased partner.
+Section 7: Partnership-At-Will.
+Defines a partnership as a "partnership-at-will" if the partnership agreement does not specify a fixed duration or a method for its determination.
+Section 8: Particular Partnership.
+Defines a partnership formed for a specific, single adventure or undertaking.
+CHAPTER II: THE RELATIONS OF PARTNERS TO ONE ANOTHER
+Section 9: General duties of partners.
+Imposes fundamental duties on partners to carry on the business for the greatest common advantage, to be just and faithful to each other, and to render true accounts and full information about all matters affecting the firm to any partner or their legal representatives.
+Section 10: Duty to indemnify for loss caused by fraud.
+Makes it a mandatory duty for every partner to compensate (indemnify) the firm for any loss caused to it by their own fraud committed in the conduct of the firm's business.
+Section 11: Determination of rights and duties of partners by contract between the partners.
+Specifies that the mutual rights and duties of partners are determined by their agreement, which can be express or implied. It also validates agreements that restrain a partner from carrying on any business other than that of the firm while they are a partner.
+Section 12: The conduct of the business.
+Sets out the default rights of partners regarding the business's conduct, subject to their contract. These include the right of every partner to participate in the business, the duty to attend diligently, the rule that ordinary matters are decided by majority, and the right of every partner to access and copy the firm's books.
+Section 13: Mutual right and liabilities.
+Details the financial rights and liabilities among partners, subject to their contract. Key rules include partners not being entitled to remuneration, sharing profits and losses equally, receiving 6% annual interest on advances beyond capital, and the firm's duty to indemnify a partner for acts done in the ordinary course of business.
+Section 14: The property of the firm.
+Defines "property of the firm" as all property, rights, and interests originally brought into the firm's stock, acquired for the firm, or purchased with firm money, including the goodwill of the business.
+Section 15: Application of the property of the firm.
+Mandates that, subject to the partnership contract, the property of the firm must be held and used by the partners exclusively for the purposes of the business.
+Section 16: Personal profits earned by partners.
+Prohibits partners from earning secret or personal profits. A partner must account to the firm for any profit derived from a firm transaction, the use of firm property, or from carrying on a competing business of the same nature.
+Section 17: Rights and duties of partners after a change in the firm.
+Provides that if a firm's constitution changes, or if a fixed-term partnership continues after its term, the mutual rights and duties of the partners remain the same as they were before the change, as far as applicable.
+CHAPTER III: RELATIONS OF PARTNERS TO THIRD PARTIES
+Section 18: Partner to be agent of the firm.
+Establishes the core principle of agency in partnership law: every partner is an agent of the firm for the purpose of its business.
+Section 19: Implied authority of partner as agent of the firm.
+Defines a partner's "implied authority" to bind the firm by acts done in the usual course of business. It also lists specific acts that are outside this implied authority, such as submitting a dispute to arbitration, opening a personal bank account for firm business, or transferring the firm's immovable property.
+Section 20: Extension and restriction of partner's implied authority.
+Allows partners to contractually expand or limit any partner's implied authority. However, a restriction is not effective against a third party who deals with the partner without knowledge of the restriction.
+Section 21: Partner's authority in an emergency.
+Grants a partner the authority in an emergency to do all acts necessary to protect the firm from loss, similar to what a person of ordinary prudence would do in their own case.
+Section 22: Mode of doing act to bind firm.
+Requires that for an act to bind the firm, it must be done or an instrument executed in the firm's name or in any other manner expressing or implying an intention to bind the firm.
+Section 23: Effect of admission by a partner.
+States that an admission or representation made by a partner concerning the firm's affairs, if made in the ordinary course of business, is considered evidence against the entire firm.
+Section 24: Effect of notice to acting partner.
+Deems that notice of any matter relating to the firm's affairs given to a partner who regularly participates in the business operates as notice to the whole firm, except in cases of fraud committed by that partner.
+Section 25: Liability of a partner for acts of the firm.
+Makes every partner’s liability for the firm's acts both joint (with all other partners) and several (individually), meaning a creditor can sue any one partner or all of them together.
+Section 26: Liability of the firm for wrongful acts of a partner.
+Holds the firm liable for any loss or injury caused to a third party by the wrongful act or omission of a partner acting in the ordinary course of the firm's business.
+Section 27: Liability of firm for misapplication by partners.
+Makes the firm liable to compensate a third party if a partner misapplies money or property received within their apparent authority or if money received by the firm is misapplied by any partner while in the firm's custody.
+Section 28: Holding out.
+Establishes liability by estoppel. A person who represents themself as a partner, or knowingly allows themself to be represented as one, is liable as a partner to anyone who gives credit to the firm based on that representation.
+CHAPTER IV: INCOMING AND OUTGOING PARTNERS
+Section 29: Rights of transferee of a partner's interest.
+Specifies that a person who receives a partner's interest (e.g., through sale or mortgage) is only entitled to receive the partner's share of profits and assets upon dissolution. They cannot interfere in the business, demand accounts, or inspect the firm's books during its continuance.
+Section 30: Minors admitted to the benefits of partnership.
+Details the legal position of a minor in a firm. A minor cannot be a partner but can be admitted to the benefits of partnership with the consent of all partners. Their share is liable for the firm's debts, but they bear no personal liability. Upon reaching majority, they have six months to elect whether to become a full partner, with failure to elect resulting in them automatically becoming a partner.
+Section 31: Introduction of a partner.
+Stipulates that no new partner can be introduced into a firm without the consent of all existing partners. An incoming partner is not liable for any debts or acts of the firm incurred before they joined.
+Section 32: Retirement of a partner.
+Outlines the methods of retirement (consent, agreement, or notice in a partnership-at-will). It clarifies that a retired partner remains liable to third parties for the firm's acts until public notice of their retirement is given.
+Section 33: Expulsion of a partner.
+Prohibits the expulsion of a partner by a majority unless the power to do so is explicitly granted by the partnership contract and is exercised in good faith. An expelled partner has the same liability as a retired partner.
+Section 34: Insolvency of a partner.
+States that a partner ceases to be a partner on the date they are adjudicated an insolvent. Their estate is not liable for any acts of the firm after the date of adjudication.
+Section 35: Liability of estate of deceased partner.
+Specifies that the estate of a deceased partner is not liable for any act of the firm performed after their death.
+Section 36: Rights of outgoing partner to carry on competing business.
+Permits an outgoing partner to start a competing business and advertise it, but subject to any contract, they cannot use the firm name, represent themselves as part of the old firm, or solicit its former customers.
+Section 37: Right of outgoing partner in certain cases to share subsequent profits.
+Grants an outgoing partner or a deceased partner's estate the right to a share of the profits made after their exit if their share of the firm's capital is still being used, or alternatively, to receive 6% annual interest on their share amount until accounts are settled.
+Section 38: Revocation of continuing guarantee by change in firm.
+Provides that a continuing guarantee given to a firm is automatically revoked for all future transactions as soon as there is a change in the constitution of the firm, unless there is an agreement to the contrary.
+CHAPTER V: DISSOLUTION OF A FIRM
+Section 39: Dissolution of a firm.
+Defines "dissolution of the firm" as the dissolution of the partnership relation between all the partners of the firm.
+Section 40: Dissolution by agreement.
+States that a firm may be dissolved with the consent of all partners or in accordance with a contract made between the partners.
+Section 41: Compulsory dissolution.
+Mandates the dissolution of a firm if all partners (or all but one) are declared insolvent, or if an event occurs that makes the firm's business unlawful.
+Section 42: Dissolution on the happening of certain contingencies.
+Lists events that automatically lead to dissolution (subject to contract), including the expiry of a fixed term, completion of the specific venture, the death of a partner, or the adjudication of a partner as an insolvent.
+Section 43: Dissolution by notice of partnership at will.
+Allows any partner in a partnership-at-will to dissolve the firm by giving a written notice of their intention to dissolve to all other partners.
+Section 44: Dissolution by the Court.
+Empowers a court to dissolve a firm at the suit of a partner on grounds such as a partner's insanity, permanent incapacity, prejudicial conduct, willful breach of the agreement, or if the business can only be carried on at a loss.
+Section 45: Liability for acts of partners done after dissolution.
+Maintains the liability of partners to third parties for any act done after dissolution as if it were a firm's act, until public notice of the dissolution is given.
+Section 46: Right of partners to have business wound up after dissolution.
+Grants every partner the right to have the firm’s property applied to pay its debts and liabilities, with any surplus distributed among the partners according to their rights.
+Section 47: Continuing authority of partners for purposes of winding up.
+States that after dissolution, the authority of each partner to bind the firm continues only to the extent necessary to wind up the firm's affairs and complete unfinished transactions.
+Section 48: Mode of settlement of accounts between partners.
+Prescribes the order for settling accounts after dissolution: losses are paid from profits, then capital; assets are used to pay third-party debts, then partner advances, then partner capital, with the remainder distributed as profits.
+Section 49: Payment of firm's debts and of separate debts.
+Establishes the rule that firm property is first applied to firm debts and a partner's separate property is first applied to their separate debts.
+Section 50: Personal profits earned after dissolution.
+Extends the duty to account for personal profits (Section 16) to any surviving partner for transactions undertaken after dissolution but before the firm’s affairs are completely wound up.
+Section 51: Return of premium on premature dissolution.
+Entitles a partner who paid a premium to enter a fixed-term partnership to a reasonable repayment if the firm dissolves prematurely, unless the dissolution is due to their own misconduct.
+Section 52: Rights where partnership contract is rescinded for fraud or misrepresentation.
+Provides remedies for a partner who was induced to join a firm by fraud, including a lien on surplus assets and the right to be indemnified by the guilty partners.
+Section 53: Right to restrain from use of firm-name or firm-property.
+Allows any partner, after dissolution, to prevent other partners from using the firm name or property for their own benefit until the winding-up is complete.
+Section 54: Agreements in restraint of trade.
+Validates reasonable agreements made upon dissolution where partners agree not to carry on a similar business within specified limits.
+Section 55: Sale of goodwill after dissolution.
+Confirms that goodwill is a firm asset to be included in the accounts and sold upon dissolution. It also outlines the rights of the buyer and the former partners regarding competing businesses.
+CHAPTER VI: REGISTRATION OF FIRMS
+Section 58: Application for registration.
+Details the process for registering a firm, which involves submitting a statement to the Registrar with prescribed particulars like the firm name, place of business, partner details, and duration.
+Section 59: Registration.
+Describes the act of registration: once the Registrar is satisfied with the application, they record the details in the Register of Firms, and the firm is considered registered from that date.
+Section 60-63: Recording of Alterations.
+These sections mandate that any subsequent changes to the firm's details—such as name, address, constitution (partners joining or leaving), or dissolution—must be notified to the Registrar within 90 days.
+Section 64: Rectification of mistakes.
+Gives the Registrar the power to correct any clerical errors or mistakes in the Register of Firms to ensure its accuracy.
+Section 65: Amendment of register by order of court.
+Requires the Registrar to amend the register in accordance with any order or direction from a court in a matter relating to a registered firm.
+Section 68: Rules of evidence.
+States that an entry in the Register of Firms is conclusive proof of the facts it contains against the signing partner, and a certified copy can be used as proof of registration.
+Section 69: Effect of Non-Registration.
+Outlines the severe consequences of non-registration. An unregistered firm cannot sue a third party, and partners cannot sue the firm or each other to enforce rights under the partnership agreement. This effectively makes registration practically mandatory for most businesses.
+CHAPTER VII: MISCELLANEOUS
+Section 70: Penalty for furnishing false particulars.
+Prescribes criminal penalties, including imprisonment for up to one year or a fine, for any person who knowingly signs a statement filed with the Registrar that contains false or incomplete information.
+Section 71: Power to make rules.
+Grants the State Government the authority to create rules to carry out the purposes of the Act, particularly regarding fees, forms, and procedures for the registration of firms.
+Section 72: Mode of giving public notice.
+Defines what constitutes a legally valid "public notice" under the Act. For key events like retirement or dissolution of a registered firm, it requires both a notice to the Registrar and publication in the Official Gazette and at least one local vernacular newspaper.
+Section 74: Savings.
+A standard legal clause that protects any rights, obligations, or legal proceedings that were already in existence before the commencement of this Act.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The Partnership Act, 1932
+Preamble
+The Act is intended to define and amend the laws that govern partnerships in India.
+CHAPTER I: PRELIMINARY
+Section 1: Short title extent and commencement.
+This section establishes the official name of the law as "The Indian Partnership Act, 1932". It specifies that the Act applies to the entirety of India, with the exception of the State of Jammu and Kashmir. The Act came into effect on October 1, 1932, although Section 69, which deals with the consequences of non-registration of a firm, became effective one year later, on October 1, 1933.
+Section 2: Definitions.
+This section provides definitions for key terms used throughout the Act.
+"act of a firm" refers to any action or omission by any partner or agent of the firm that creates a legal right that can be enforced either by the firm against others or against the firm by others.
+"business" is broadly defined to encompass every type of trade, occupation, and profession.
+"prescribed" means anything that is specified or required by the rules made under this Act.
+"Registrar" denotes the Registrar of Firms, including Deputy and Assistant Registrars appointed under the Act.
+"third party" is any individual or entity who is not a partner in the specific firm being referred to.
+Any other expressions not defined in this Act but defined in the Indian Contract Act, 1872, will have the meanings assigned to them in that Act.
+Section 3: Application of provisions of Act IX of 1872.
+This section clarifies that the provisions of the Indian Contract Act, 1872, which have not been repealed, will continue to be applicable to partnership firms, provided they do not conflict with the explicit provisions laid out in The Partnership Act, 1932.
+CHAPTER II: THE NATURE OF PARTNERSHIP
+Section 4: Definition of "Partnership", "Partner", "Firm" and "Firm-Name".
+"Partnership" is defined as the relationship between individuals who have formally agreed to share the profits generated from a business. This business must be carried on either by all the partners together or by one or more partners acting on behalf of all. The individuals who enter into this relationship are known individually as "partners" and collectively as a "firm". The name under which they conduct their business is called the "firm-name".
+Section 5: Partnership not created by status.
+The formation of a partnership is based on a contract between individuals, not on their personal or family status. The Act specifically clarifies that members of a Hindu Undivided Family (HUF) conducting a family business or a Burmese Buddhist husband and wife carrying on business together are not, by virtue of their status alone, considered partners under this Act.
+Section 6: Mode of determining existence of partnership.
+To determine if a partnership exists, one must look at the real relationship between the parties, considering all relevant facts. Sharing profits from a joint property does not in itself create a partnership. Similarly, receiving a share of business profits does not automatically make one a partner, especially in cases where the payment is made to a lender, an employee as remuneration, a widow or child of a deceased partner as an annuity, or a previous owner as consideration for the sale of goodwill.
+Section 7: Partnership-At-Will.
+A partnership is classified as a "partnership-at-will" if the partnership agreement does not specify a fixed duration for its existence or outline a procedure for its termination. Such a partnership can be dissolved by any partner at any time by giving notice.
+Section 8: Particular Partnership.
+This section allows for the formation of a partnership for a specific, limited purpose, such as for single adventures or undertakings, as opposed to a general ongoing business.
+CHAPTER III: RELATIONS OF PARTNERS TO ONE ANOTHER
+Section 9: General duties of partners.
+Partners have a fundamental duty to conduct the firm's business in a way that provides the greatest common advantage for all. They must act with justice and faithfulness towards each other and are obligated to provide true accounts and full information on all matters affecting the firm to any partner or their legal representatives.
+Section 10: Duty to indemnify for loss caused by fraud.
+Every partner is required to compensate the firm for any losses it suffers as a direct result of that partner's fraud in the conduct of the business.
+Section 11: Determination of rights and duties of partners by contract between the partners.
+The mutual rights and duties of partners are primarily governed by the contract they enter into, which can be either explicitly stated or implied through their course of dealings. This contract can be modified with the consent of all partners. This section also validates agreements in restraint of trade within a partnership, allowing a contract to prevent a partner from engaging in any business other than the firm's business while they are a partner.
+Section 12: The conduct of the business.
+Unless the partnership contract specifies otherwise, every partner has the right to participate in the business, is bound to attend diligently to their duties, and has the right to access, inspect, and copy the firm's books. Decisions on ordinary matters are made by a majority, but changing the fundamental nature of the business requires unanimous consent.
+Section 13: Mutual right and liabilities.
+Subject to their contract, partners share profits and contribute to losses equally. No partner is entitled to remuneration. A partner is entitled to 6% annual interest on advances made beyond their capital contribution. The firm must indemnify a partner for payments made in the ordinary course of business, while a partner must indemnify the firm for losses caused by their willful neglect.
+Section 14: The property of the firm.
+The "property of the firm" includes all assets originally contributed, acquired for the firm, or developed in the course of business, including the business's goodwill. Any property purchased with the firm's funds is presumed to be firm property.
+Section 15: Application of the property of the firm.
+The firm's property must be held and utilized by the partners exclusively for the purposes of the partnership's business, as dictated by their agreement.
+Section 16: Personal profits earned by partners.
+A partner must account for and pay to the firm any personal profit derived from any firm transaction, the use of firm property, or the firm's business connections or name. This also applies to profits from any competing business they carry on.
+Section 17: Rights and duties of partners after a change in the firm.
+When a firm's constitution changes, or when a fixed-term partnership continues after its term, the mutual rights and duties of the partners remain the same as they were before the change, unless a new agreement is made.
+CHAPTER IV: RELATIONS OF PARTNERS TO THIRD PARTIES
+Section 18: Partner to be agent of the firm.
+For the purposes of the firm's business, every partner acts as an agent of the firm, and their actions can bind the other partners.
+Section 19: Implied authority of partner as agent of the firm.
+An act performed by a partner in the usual course of the firm's business binds the firm; this is known as a partner's "implied authority". However, this implied authority does not extend to certain acts like submitting disputes to arbitration, opening a bank account in their own name, acquiring or transferring immovable property for the firm, or entering into a partnership on behalf of the firm, unless there is a specific usage or custom of trade to the contrary.
+Section 20: Extension and restriction of partner's implied authority.
+Partners can, by contract, expand or limit the implied authority of any partner. However, a third party who is unaware of such a restriction is not affected by it, and the firm will still be bound by the partner's act.
+Section 21: Partner's authority in an emergency.
+In an emergency, a partner has the authority to take any action to protect the firm from loss that a person of ordinary prudence would take in their own situation. Such actions are binding on the firm.
+Section 22: Mode of doing act to bind firm.
+To legally bind the firm, any act or document must be executed in the firm's name or in a manner that clearly indicates the intention to bind the firm.
+Section 23: Effect of admission by a partner.
+An admission or representation made by a partner regarding the firm's affairs during the ordinary course of business serves as evidence against the entire firm.
+Section 24: Effect of notice to acting partner.
+Notice of any matter concerning the firm's affairs, when given to a partner who regularly participates in the business, is considered as notice to the entire firm, except in cases where that partner is committing fraud against the firm.
+Section 25: Liability of a partner for acts of the firm.
+Every partner is jointly and severally liable for all the acts of the firm that were done while they were a partner. This means a creditor can sue all partners together or any one partner individually for the full amount of the firm's debt.
+Section 26: Liability of the firm for wrongful acts of a partner.
+The firm is held liable for any loss or injury caused to a third party due to the wrongful act or omission of a partner, provided the partner was acting in the ordinary course of the firm's business or with the authority of the other partners.
+Section 27: Liability of firm for misapplication by partners.
+The firm is obligated to compensate for any loss if a partner misapplies money or property received from a third party while acting within their apparent authority, or if the firm receives money or property that is subsequently misapplied by any partner while in the firm's custody.
+Section 28: Holding out.
+If a person represents themselves as a partner in a firm (or allows such a representation) and a third party gives credit to the firm based on that representation, the person is liable as if they were a partner. However, the use of a deceased partner's name in the business does not automatically make their estate liable for the firm's debts after their death.
+Section 29: Rights of transferee of a partner's interest.
+If a partner transfers their interest in the firm to an outsider, the transferee only gains the right to receive the partner's share of the profits. They cannot interfere in the business, demand accounts, or inspect the firm's books. If the firm is dissolved, the transferee is entitled to the partner's share of the assets.
+Section 30: Minors admitted to the benefits of partnership.
+A minor cannot be a full partner but can be admitted to the benefits of a partnership with the consent of all existing partners. The minor's share is liable for the firm's debts, but the minor is not personally liable. Within six months of reaching the age of majority, they must decide whether to become a full partner. If they do, they become personally liable for all acts of the firm since their admission to its benefits. If they do not, their rights and liabilities remain limited as they were during their minority.
+CHAPTER V: INCOMING AND OUTGOING PARTNERS
+Section 31: Introduction of a partner.
+No new person can be introduced as a partner into an existing firm without the unanimous consent of all the existing partners, unless their partnership agreement provides otherwise. An incoming partner is not liable for the firm's debts incurred before they joined.
+Section 32: Retirement of a partner.
+A partner may retire with the consent of all other partners, in accordance with an express agreement, or, in a partnership-at-will, by giving written notice. A retiring partner remains liable for the firm's acts until public notice of their retirement is given. They can be discharged from liability by an agreement with the third party and the remaining partners.
+Section 33: Expulsion of a partner.
+A partner cannot be expelled by a majority of partners unless the power to do so is explicitly granted in the partnership contract and is exercised in good faith. An expelled partner has the same liabilities and notice requirements as a retired partner.
+Section 34: Insolvency of a partner.
+When a partner is declared insolvent, they immediately cease to be a partner. If the firm is not dissolved, the insolvent partner's estate is not liable for any acts of the firm done after the date of the insolvency order, and the firm is not liable for any acts of the insolvent partner.
+Section 35: Liability of estate of deceased partner.
+If a firm continues its business after the death of a partner, the deceased partner's estate is not liable for any acts of the firm performed after their death.
+Section 36: Rights of outgoing partner to carry on competing business.
+An outgoing partner is free to start a competing business and advertise it. However, unless otherwise agreed, they cannot use the old firm's name, represent themselves as continuing the old business, or solicit the old firm's customers. Partners can enter into a reasonable agreement restraining the outgoing partner from carrying on a similar business.
+Section 37: Right of outgoing partner in certain cases to share subsequent profits.
+If an outgoing partner's accounts are not settled and the remaining partners continue the business using the firm's assets, the outgoing partner (or their estate) is entitled to a share of the profits attributable to their share of the assets or to 6% annual interest on the value of their share, at their option.
+Section 38: Revocation of continuing guarantee by change in firm.
+Any change in the constitution of a firm automatically revokes a continuing guarantee given to that firm for all future transactions, unless there is an agreement to the contrary.
+CHAPTER VI: DISSOLUTION OF A FIRM
+Section 39: Dissolution of a firm.
+The "dissolution of the firm" refers to the dissolution of the partnership relationship among all the partners of the firm, effectively ending the firm's existence as a going concern.
+Section 40: Dissolution by agreement.
+A firm can be dissolved at any time with the mutual consent of all the partners or in accordance with a specific provision for dissolution laid out in the partnership agreement.
+Section 41: Compulsory dissolution.
+A firm is automatically and compulsorily dissolved if all partners (or all but one) are declared insolvent, or if an event occurs that makes the business of the firm unlawful.
+Section 42: Dissolution on the happening of certain contingencies.
+Unless the partnership agreement states otherwise, a firm is dissolved upon the expiry of its fixed term, the completion of its specific venture, the death of a partner, or the adjudication of a partner as an insolvent.
+Section 43: Dissolution by notice of partnership at will.
+In a partnership-at-will, any partner can dissolve the firm by giving a written notice to all other partners expressing their intention to dissolve it.
+Section 44: Dissolution by the Court.
+A court can order the dissolution of a firm at the request of a partner on several grounds, including a partner's insanity, permanent incapacity, prejudicial conduct, willful breach of the agreement, the business running at a loss, or any other reason that makes it just and equitable to dissolve the firm.
+Section 45: Liability for acts of partners done after dissolution.
+Even after dissolution, partners remain liable to third parties for any acts that would have bound the firm, until public notice of the dissolution is given. However, the estate of a deceased or insolvent partner is not liable for acts done after their death or insolvency.
+Section 46: Right of partners to have business wound up after dissolution.
+Upon dissolution, every partner has the right to have the firm's property applied to pay off its debts and liabilities, with any remaining surplus distributed among the partners according to their respective rights.
+Section 47: Continuing authority of partners for purposes of winding up.
+After dissolution, the authority of each partner to bind the firm continues only to the extent necessary to wind up the firm's affairs and complete transactions that were started but not finished before the dissolution.
+Section 48: Mode of settlement of accounts between partners.
+This section outlines the rules for settling accounts after dissolution. Losses are paid first from profits, then from capital, and finally by partners individually. Assets are used to pay third-party debts, then partner advances, then partner capital, with any residue being divided in the profit-sharing ratio.
+Section 49: Payment of firm's debts and of separate debts.
+Firm property is first used to pay firm debts, and a partner's personal property is first used to pay their personal debts. Any surplus from one can be used to pay the other.
+Section 50: Personal profits earned after dissolution.
+The rule against a partner making personal profits from firm transactions (Section 16) continues to apply to any surviving partner or representative of a deceased partner for transactions undertaken after dissolution but before the firm's affairs are fully wound up.
+Section 51: Return of premium on premature dissolution.
+If a partner paid a premium to join a fixed-term partnership that dissolves early, they may be entitled to a repayment of all or part of that premium, unless the dissolution was due to their own misconduct or the partnership agreement prohibits it.
+Section 52: Rights where partnership contract is rescinded for fraud or misrepresentation.
+A partner who was induced to join a firm through fraud or misrepresentation has the right to rescind the contract and can claim a lien on the firm's surplus assets, rank as a creditor for payments made, and be indemnified by the guilty partners.
+Section 53: Right to restrain from use of firm-name or firm-property.
+After dissolution, any partner can prevent other partners from using the firm's name or property for their own benefit until the winding-up process is complete.
+Section 54: Agreements in restraint of trade.
+Partners can validly agree that upon dissolution, some or all of them will not engage in a similar business for a specified period or within certain geographical limits, provided the restrictions are reasonable.
+Section 55: Sale of goodwill after dissolution.
+Goodwill is treated as a firm asset upon dissolution and can be sold. The seller of the goodwill may start a competing business but cannot use the old firm-name or solicit old customers, unless otherwise agreed.
+CHAPTER VII: REGISTRATION OF FIRMS
+Section 56: Power to exempt from application of this chapter.
+The State Government has the authority to exempt any part of the state from the requirements of this chapter regarding the registration of firms.
+Section 57: Appointment of registrar of firms and deputy and assistant registrars of firms.
+The State Government is empowered to appoint a Registrar of Firms, as well as Deputy and Assistant Registrars, to manage the registration process.
+Section 58: Application for registration.
+To register a firm, partners must submit a signed statement to the Registrar containing key details like the firm name, nature and place of business, names and addresses of partners, and the duration of the firm. This application must be made within one year of the firm's formation.
+Section 59: Registration.
+Once the Registrar is satisfied that all requirements have been met, they will record the firm's details in the Register of Firms. Upon this entry, the firm is considered registered and must use the word "(Registered)" after its name.
+Section 59A-1: Late registration on payment of penalty.
+A firm that misses the one-year deadline for registration can still register by paying a penalty of one hundred rupees for each year of delay.
+Sections 59A & 59B: These sections provide administrative procedures for Registrars to update their registers following the reorganization of states, specifically the States Reorganisation Act, 1956, and the formation of Gujarat State from Bombay State in 1960.
+Section 60-63: Recording of Alterations.
+These sections mandate that any changes to a registered firm—such as alterations in the firm name, business nature, location, partner details, or firm constitution (including dissolution)—must be reported to the Registrar within 90 days. The Registrar will then update the Register of Firms accordingly.
+Section 64: Rectification of mistakes.
+The Registrar has the power to correct clerical errors or mistakes in the Register of Firms to ensure it aligns with the documents filed by the firm.
+Section 65: Amendment of register by order of court.
+A court that makes a decision affecting a registered firm can order the Registrar to amend the firm's entry in the register to reflect the court's judgment.
+Section 66: Inspection of register and filed documents.
+The Register of Firms and all related documents are public records and can be inspected by anyone upon payment of a prescribed fee.
+Section 67: Grant of copies.
+Any person can request and receive a certified copy of any entry in the Register of Firms after paying the required fee.
+Section 68: Rules of evidence.
+A statement recorded in the register is conclusive proof against the person who signed it. A certified copy of an entry serves as legal proof of the firm's registration and the information it contains.
+Section 69: Effect of Non-Registration.
+This is a critical section outlining the consequences of not registering a firm. An unregistered firm (or its partners) cannot file a lawsuit against a third party or against another partner to enforce a contractual right. This disability severely limits the firm's ability to seek legal remedy. Certain exceptions apply, such as suits by heirs of a deceased partner for accounts.
+Section 69A: Penalty for contravention of Section 60, 61, 62, or 63.
+If a registered firm fails to notify the Registrar of changes as required by these sections, the Registrar may refuse to update the records until a daily penalty is paid for the period of the delay.
+Section 70: Penalty for furnishing false particulars.
+Knowingly providing false or incomplete information in any statement or notice to the Registrar is a criminal offense, punishable by imprisonment for up to one year, a fine, or both.
+Section 70A: Maximum fees and power to amend schedule I.
+The fees payable under the Act are capped by the amounts listed in Schedule I. The State Government has the power to amend this schedule by notification.
+Section 71: Power to make rules.
+The State Government is authorized to create rules to implement the provisions of this chapter, including prescribing forms, fees, procedures for the Registrar, and conditions for inspection of documents.
+CHAPTER VIII: SUPPLEMENTAL
+Section 72: Mode of giving public notice.
+A public notice required under the Act (e.g., for retirement or dissolution of a registered firm) must be given by notifying the Registrar of Firms and publishing it in the Official Gazette and at least one local vernacular newspaper.
+Section 73: Repeals.
+This section has been repealed by a subsequent act.
+Section 74: Savings.
+This section ensures that the Act does not retroactively affect any rights, liabilities, or legal proceedings that existed before its commencement. It preserves the validity of past actions and other related laws not expressly repealed.
+THE SCHEDULES
+SCHEDULE-I: MAXIMUM FEES
+This schedule lists the maximum fees payable for various filings and services under the Act, such as submitting statements for registration, filing appeals, giving intimations of changes, and obtaining copies or inspections of records.
+SCHEDULE-II: ENACTMENTS REPEALED
+This schedule, which listed laws repealed by this Act, was itself repealed by the Repealing Act, 1938.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The Insolvency and Bankruptcy Code, 2016
+Preamble
+The Act is designed to consolidate and amend the various laws concerning the reorganisation and insolvency resolution of corporate entities, partnership firms, and individuals. The primary objectives are to complete these processes in a time-bound manner, maximize the value of the assets of the concerned persons, encourage entrepreneurship, ensure the availability of credit, and balance the interests of all stakeholders. It also establishes the Insolvency and Bankruptcy Board of India (IBBI) and addresses related matters.
+Part I: Preliminary
+Section 1: Short title, extent and commencement
+This section gives the law its official name, The Insolvency and Bankruptcy Code, 2016. It specifies that the Code applies to the whole of India. The Code's provisions come into force on dates appointed by the Central Government through notifications in the Official Gazette. The government can appoint different commencement dates for different provisions of the Code.
+Section 2: Application
+This section outlines the entities and individuals to whom the provisions of the Code apply in matters of insolvency, liquidation, or bankruptcy. This includes:
+Any company incorporated under the Companies Act, 2013, or any previous company law.
+Other companies that are governed by a special Act, except where the Code's provisions are inconsistent with that special Act.
+Any Limited Liability Partnership (LLP) incorporated under the LLP Act, 2008.
+Other incorporated bodies as specified by the Central Government via notification.
+Personal guarantors to corporate debtors.
+Partnership firms and proprietorship firms.
+Individuals, other than the personal guarantors mentioned above.
+
+
+Section 3: Definitions
+This section provides definitions for key terms used throughout the Code. Some of the important definitions include:
+"Board": The Insolvency and Bankruptcy Board of India (IBBI), established under Section 188.
+"Claim": A right to payment or a right to remedy for a breach of contract that results in a right to payment, regardless of whether it is secured, unsecured, disputed, or fixed.
+"Corporate debtor": A corporate person who owes a debt to any person. A "corporate person" is defined as a company, LLP, or any other person with limited liability, but it excludes financial service providers.
+"Creditor": Any person to whom a debt is owed. This includes financial, operational, secured, and unsecured creditors.
+"Debt": A liability or obligation related to a claim that is due from any person, including both financial and operational debts.
+"Default": The non-payment of a debt when all or part of it has become due and payable but has not been paid.
+"Financial service provider": A person engaged in providing financial services based on an authorization or registration from a financial sector regulator.
+"Property": Includes money, goods, land, and every description of property in or outside India, along with any present, future, or contingent interest in property.
+"Secured creditor": A creditor who benefits from a created security interest. "Security interest" refers to a right, title, or interest in a property created to secure the payment of an obligation, such as a mortgage or charge, but does not include a performance guarantee.
+Section 4: Application of this Part
+This Part of the Code specifically applies to matters concerning the insolvency and liquidation of corporate debtors. It is triggered when the minimum amount of default is one lakh rupees ($₹1,00,000$). The Central Government has the authority to increase this minimum default amount by notification, but the value cannot exceed one crore rupees ($₹1,00,00,000$).
+Section 5: Definitions
+This section defines key terms specifically for the purpose of Part II, which deals with corporate persons. Some important definitions are:
+"Adjudicating Authority": The National Company Law Tribunal (NCLT) constituted under the Companies Act, 2013.
+"Financial creditor": Any person to whom a financial debt is owed, including anyone to whom such debt has been legally assigned or transferred.
+"Financial debt": A debt disbursed against the consideration for the time value of money. This includes money borrowed against interest, amounts raised through bonds or debentures, and liabilities from finance or capital leases. An explanation clarifies that any amount raised from an allottee under a real estate project is also considered a financial debt.
+"Insolvency commencement date": The date on which the Adjudicating Authority admits an application for initiating the corporate insolvency resolution process.
+"Insolvency resolution process period": A period of 180 days starting from the insolvency commencement date.
+"Operational creditor": A person to whom an operational debt is owed.
+"Operational debt": A claim related to the provision of goods or services, including employment, or dues arising under any law payable to the Central or State Government or any local authority.
+"Related party": In relation to a corporate debtor, this defines a broad range of individuals and entities, including directors, partners, key managerial personnel, their relatives, and other entities that hold a certain level of control or influence over the corporate debtor .
+"Resolution applicant": A person who, individually or jointly, submits a resolution plan to the resolution professional.
+"Resolution plan": A plan proposed by a resolution applicant for the insolvency resolution of the corporate debtor as a going concern. This can include provisions for restructuring, merger, or demerger.
+
+
+
+
+Section 6: Persons who may initiate corporate insolvency resolution process
+When a corporate debtor commits a default, the Corporate Insolvency Resolution Process (CIRP) can be initiated by a financial creditor, an operational creditor, or the corporate debtor itself
+Section 7: Initiation of corporate insolvency resolution process by financial creditor
+A financial creditor, either alone or jointly with others, can file an application with the Adjudicating Authority (the NCLT) once a default has occurred.
+Special Conditions: For certain financial creditors, such as allottees in a real estate project, the application must be filed jointly by at least 100 such allottees or not less than 10% of the total number of allottees in that project, whichever is less.
+Application Requirements: The application must include proof of default, the name of a proposed Interim Resolution Professional (IRP), and any other information specified by the Board .
+Admission/Rejection: The Adjudicating Authority must ascertain the existence of the default and pass an order within 14 days. The application will be admitted if a default is confirmed, the application is complete, and no disciplinary proceedings are pending against the proposed IRP. Before rejecting an incomplete application, the Authority must give the applicant seven days to rectify the defect.
+Commencement: The CIRP officially begins on the date the application is admitted by the Adjudicating Authority.
+Section 8: Insolvency resolution by operational creditor
+Before applying to initiate CIRP, an operational creditor must first deliver a demand notice or a copy of an invoice to the corporate debtor, demanding payment of the defaulted amount. The corporate debtor then has a period of ten days from receiving the notice to either make the payment or inform the creditor about the existence of a dispute regarding the debt.
+Section 9: Application for initiation of corporate insolvency resolution process by operational creditor
+If, after ten days from the delivery of the demand notice, the operational creditor has not received payment or a notice of dispute, they may file an application with the Adjudicating Authority to initiate CIRP.
+Application Requirements: The application must be accompanied by a copy of the demand notice or invoice and an affidavit stating that no notice of dispute was received from the corporate debtor .
+Admission/Rejection: The Adjudicating Authority has 14 days to review the application and either admit or reject it. The application is admitted if it is complete, the debt remains unpaid, proper notice was delivered, and there is no record of a dispute .
+Commencement: The CIRP starts from the date of the admission of the application
+Section 10: Initiation of corporate insolvency resolution process by corporate applicant
+A corporate debtor that has committed a default can itself file an application to initiate a CIRP. The application must include its books of account, details of the proposed IRP, and a special resolution passed by its shareholders (or a resolution by at least three-fourths of its partners, in the case of an LLP) approving the filing . The Adjudicating Authority will admit the application within 14 days if it is complete.
+Section 10A: Suspension of initiation of corporate insolvency resolution process
+This section introduced a temporary suspension on initiating CIRP. It states that no application could be filed for any default arising on or after March 25, 2020, for an initial period of six months (which could be extended up to one year). This provision explicitly clarifies that it does not apply to any defaults that occurred before March 25, 2020.
+Of course. Here is the second part of the detailed summary of the Insolvency and Bankruptcy Code, 2016, covering pages 21 through 53.
+Section 6: Persons who may initiate corporate insolvency resolution process
+When a corporate debtor commits a default, the Corporate Insolvency Resolution Process (CIRP) can be initiated by a financial creditor, an operational creditor, or the corporate debtor itself.
+Section 7: Initiation of corporate insolvency resolution process by financial creditor
+A financial creditor, either alone or jointly with others, can file an application with the Adjudicating Authority (the NCLT) once a default has occurred.
+Special Conditions: For certain financial creditors, such as allottees in a real estate project, the application must be filed jointly by at least 100 such allottees or not less than 10% of the total number of allottees in that project, whichever is less.
+Application Requirements: The application must include proof of default, the name of a proposed Interim Resolution Professional (IRP), and any other information specified by the Board .
+Admission/Rejection: The Adjudicating Authority must ascertain the existence of the default and pass an order within 14 days. The application will be admitted if a default is confirmed, the application is complete, and no disciplinary proceedings are pending against the proposed IRP. Before rejecting an incomplete application, the Authority must give the applicant seven days to rectify the defect.
+Commencement: The CIRP officially begins on the date the application is admitted by the Adjudicating Authority.
+Section 8: Insolvency resolution by operational creditor
+Before applying to initiate CIRP, an operational creditor must first deliver a demand notice or a copy of an invoice to the corporate debtor, demanding payment of the defaulted amount. The corporate debtor then has a period of ten days from receiving the notice to either make the payment or inform the creditor about the existence of a dispute regarding the debt.
+Section 9: Application for initiation of corporate insolvency resolution process by operational creditor
+If, after ten days from the delivery of the demand notice, the operational creditor has not received payment or a notice of dispute, they may file an application with the Adjudicating Authority to initiate CIRP.
+Application Requirements: The application must be accompanied by a copy of the demand notice or invoice and an affidavit stating that no notice of dispute was received from the corporate debtor .
+Admission/Rejection: The Adjudicating Authority has 14 days to review the application and either admit or reject it. The application is admitted if it is complete, the debt remains unpaid, proper notice was delivered, and there is no record of a dispute .
+Commencement: The CIRP starts from the date of the admission of the application.
+Section 10: Initiation of corporate insolvency resolution process by corporate applicant
+A corporate debtor that has committed a default can itself file an application to initiate a CIRP. The application must include its books of account, details of the proposed IRP, and a special resolution passed by its shareholders (or a resolution by at least three-fourths of its partners, in the case of an LLP) approving the filing . The Adjudicating Authority will admit the application within 14 days if it is complete.
+Section 10A: Suspension of initiation of corporate insolvency resolution process
+This section introduced a temporary suspension on initiating CIRP. It states that no application could be filed for any default arising on or after March 25, 2020, for an initial period of six months (which could be extended up to one year). This provision explicitly clarifies that it does not apply to any defaults that occurred before March 25, 2020.
+Section 11: Persons not entitled to make application
+This section lists persons who are ineligible to initiate a CIRP. This includes a corporate debtor who is already undergoing a CIRP, has completed a CIRP within the preceding 12 months, has violated a previously approved resolution plan, or is already under a liquidation order
+Section 11A: Disposal of applications under section 54C and under section 7, 9 or 10
+This section establishes a rule of priority when both a pre-packaged insolvency application and a standard CIRP application are pending for the same corporate debtor. The Adjudicating Authority must first dispose of the pre-packaged application if it is pending. If the pre-packaged application is filed within 14 days of a pending CIRP application, the pre-packaged one is decided first. If it's filed after 14 days, the standard CIRP application is disposed of first.
+Section 12: Time-limit for completion of insolvency resolution process
+The CIRP must be completed within 180 days from the insolvency commencement date. This period can be extended once by a maximum of 90 days if approved by a resolution of the Committee of Creditors with at least a 66% voting share. Crucially, a proviso mandates that the CIRP must be completed within a total of 330 days from the commencement date, which includes any extensions and time spent in legal proceedings.
+Section 12A: Withdrawal of application admitted under section 7, 9 or 10
+The Adjudicating Authority may permit the withdrawal of an application that has already been admitted. This requires an application by the original applicant and the approval of 90% of the voting share of the Committee of Creditors.
+Section 13: Declaration of moratorium and public announcement
+Upon admission of a CIRP application, the Adjudicating Authority must, by order:
+Declare a moratorium for the purposes outlined in Section 14.
+Cause a public announcement of the CIRP initiation and call for creditors to submit their claims.
+Appoint an Interim Resolution Professional (IRP).
+Section 14: Moratorium
+The moratorium, effective from the insolvency commencement date, prohibits the following actions:
+The filing of new lawsuits or continuation of pending legal proceedings against the corporate debtor.
+The transfer, encumbrance, or disposal of any of the corporate debtor's assets.
+Any action to foreclose on, recover, or enforce any security interest against the corporate debtor.
+The recovery of any property by an owner or lessor that is occupied by or in the possession of the corporate debtor. The supply of essential and critical goods or services to the corporate debtor cannot be terminated or suspended during the moratorium period, provided the debtor pays for supplies made during this period. The moratorium remains in effect until the completion of the CIRP.
+Section 15: Public announcement of corporate insolvency resolution process
+The public announcement must contain specific information, including the name and address of the corporate debtor, details of the IRP, the last date for the submission of claims, and the date on which the CIRP is scheduled to end .
+Section 16: Appointment and tenure of interim resolution professional
+The Adjudicating Authority appoints an IRP on the insolvency commencement date. If the application was filed by a financial creditor or the corporate debtor, the resolution professional proposed by them is typically appointed, provided no disciplinary proceedings are pending against them. The IRP's tenure lasts until the Committee of Creditors appoints a Resolution Professional under Section 22.
+Section 17: Management of affairs of corporate debtor by interim resolution professional
+From the IRP's appointment, the following changes occur:
+The management of the corporate debtor's affairs vests in the IRP.
+The powers of the Board of Directors (or partners) are suspended and are exercised by the IRP.
+The officers and managers of the company must report to the IRP, and financial institutions must follow the IRP's instructions regarding the debtor's accounts.
+Section 18: Duties of interim resolution professional
+The key duties of the IRP include:
+Collecting all information related to the assets, finances, and operations to determine the debtor's financial position.
+Receiving and collating all claims submitted by creditors.
+Constituting a Committee of Creditors (CoC).
+Monitoring the debtor's assets and managing its operations.
+Taking control and custody of all assets over which the corporate debtor has ownership rights.
+Section 19: Personnel to extend co-operation to interim resolution professional
+The personnel of the corporate debtor, its promoters, and anyone associated with its management are legally required to extend all assistance and cooperation to the IRP. If they fail to do so, the IRP can apply to the Adjudicating Authority for an order directing them to comply.
+Section 20: Management of operations of corporate debtor as going concern
+The IRP must make every effort to protect and preserve the value of the corporate debtor's property and manage its operations as a going concern. To achieve this, the IRP has the authority to appoint professionals, enter into or modify contracts, and raise interim finance .
+Section 21: Committee of creditors
+The IRP forms a Committee of Creditors (CoC) after gathering and verifying all claims.
+Composition: The CoC is composed of all the financial creditors of the corporate debtor. A financial creditor who is a related party to the debtor has no right to representation, participation, or voting in CoC meetings.
+Voting Share: Each financial creditor's voting share is determined based on the proportion of their financial debt in relation to the total financial debt.
+Authorised Representative: For classes of creditors, such as homebuyers or bondholders, an authorised representative is appointed to vote on their behalf in the CoC meetings .
+Decision Making: Unless otherwise specified, all decisions of the CoC must be approved by a vote of not less than 51% of the voting share of the financial creditors.
+Section 22: Appointment of resolution professional
+The first meeting of the Committee of Creditors (CoC) must be held within seven days of its constitution. In this meeting, the CoC, by a majority vote of not less than 66% of the voting share, decides to either continue with the Interim Resolution Professional (IRP) as the final Resolution Professional (RP) or replace the IRP with a different RP. The CoC must file its decision with the Adjudicating Authority, and if a new RP is proposed, their name is sent to the IBBI for confirmation before appointment.
+Section 23: Resolution professional to conduct corporate insolvency resolution process
+The Resolution Professional (RP) is tasked with conducting the entire CIRP and managing the operations of the corporate debtor during this period. The RP's responsibility to manage the debtor's operations continues even after the CIRP period expires, up until the Adjudicating Authority either approves a resolution plan or passes an order for liquidation.
+Section 24: Meeting of committee of creditors
+The RP is responsible for conducting all meetings of the CoC. Notice of each meeting must be given to all members of the CoC, members of the suspended Board of Directors, and representatives of operational creditors if their collective dues amount to at least 10% of the total debt . While directors and operational creditor representatives may attend these meetings, they do not have any voting rights.
+Section 25: Duties of resolution professional
+The primary duty of the RP is to preserve and protect the assets of the corporate debtor, including its continued business operations. Key duties include:
+Taking immediate custody and control of all assets and business records of the corporate debtor.
+Representing the corporate debtor in legal proceedings.
+Raising interim finances as approved by the CoC.
+Preparing the information memorandum for prospective applicants.
+Inviting prospective resolution applicants who meet the specified criteria to submit resolution plans.
+Section 25A: Rights and duties of authorised representative of financial creditors
+An authorised representative (AR) for a class of financial creditors (such as homebuyers or bondholders) has the right to participate and vote in CoC meetings on behalf of the creditors they represent. The AR must vote strictly according to the prior instructions received from each creditor. However, a key provision allows the AR to cast a vote on behalf of all the financial creditors they represent based on a decision taken by a vote of more than 50% of the voting share of the creditors who have cast their vote .
+Section 26: Application for avoidance of transactions not to affect proceedings
+The filing of an application by the RP to reverse or "avoid" certain past transactions (such as preferential or fraudulent transactions) will not affect or halt the ongoing proceedings of the CIRP.
+Section 27: Replacement of resolution professional by committee of creditors
+At any point during the CIRP, the CoC can decide to replace the current RP. This decision requires a resolution passed by a vote of 66% of the voting shares. The CoC then forwards the name of the proposed new RP to the Adjudicating Authority for appointment, following confirmation by the IBBI .
+Section 28: Approval of committee of creditors for certain actions
+The RP is prohibited from taking certain significant actions without first obtaining the prior approval of the CoC, which requires a 66% majority vote. These actions include:
+Raising any interim finance above a pre-decided amount.
+Creating any security interest over the assets of the corporate debtor.
+Changing the capital structure of the company.
+Undertaking any related party transactions.
+Making any change in the management of the corporate debtor or its subsidiary. Any such action taken by the RP without CoC approval is considered void.
+Of course. Here is the third part of the detailed summary of the Insolvency and Bankruptcy Code, 2016, covering pages 54 through 81. This part focuses on the core procedures of the Corporate Insolvency Resolution Process (CIRP).
+Section 22: Appointment of resolution professional
+The first meeting of the Committee of Creditors (CoC) must be held within seven days of its constitution. In this meeting, the CoC, by a majority vote of not less than 66% of the voting share, decides to either continue with the Interim Resolution Professional (IRP) as the final Resolution Professional (RP) or replace the IRP with a different RP. The CoC must file its decision with the Adjudicating Authority, and if a new RP is proposed, their name is sent to the IBBI for confirmation before appointment.
+Section 23: Resolution professional to conduct corporate insolvency resolution process
+The Resolution Professional (RP) is tasked with conducting the entire CIRP and managing the operations of the corporate debtor during this period. The RP's responsibility to manage the debtor's operations continues even after the CIRP period expires, up until the Adjudicating Authority either approves a resolution plan or passes an order for liquidation.
+Section 24: Meeting of committee of creditors
+The RP is responsible for conducting all meetings of the CoC. Notice of each meeting must be given to all members of the CoC, members of the suspended Board of Directors, and representatives of operational creditors if their collective dues amount to at least 10% of the total debt . While directors and operational creditor representatives may attend these meetings, they do not have any voting rights.
+Section 25: Duties of resolution professional
+The primary duty of the RP is to preserve and protect the assets of the corporate debtor, including its continued business operations. Key duties include:
+Taking immediate custody and control of all assets and business records of the corporate debtor.
+Representing the corporate debtor in legal proceedings.
+Raising interim finances as approved by the CoC.
+Preparing the information memorandum for prospective applicants.
+Inviting prospective resolution applicants who meet the specified criteria to submit resolution plans.
+Section 25A: Rights and duties of authorised representative of financial creditors
+An authorised representative (AR) for a class of financial creditors (such as homebuyers or bondholders) has the right to participate and vote in CoC meetings on behalf of the creditors they represent. The AR must vote strictly according to the prior instructions received from each creditor. However, a key provision allows the AR to cast a vote on behalf of all the financial creditors they represent based on a decision taken by a vote of more than 50% of the voting share of the creditors who have cast their vote .
+Section 26: Application for avoidance of transactions not to affect proceedings
+The filing of an application by the RP to reverse or "avoid" certain past transactions (such as preferential or fraudulent transactions) will not affect or halt the ongoing proceedings of the CIRP.
+Section 27: Replacement of resolution professional by committee of creditors
+At any point during the CIRP, the CoC can decide to replace the current RP. This decision requires a resolution passed by a vote of 66% of the voting shares. The CoC then forwards the name of the proposed new RP to the Adjudicating Authority for appointment, following confirmation by the IBBI .
+Section 28: Approval of committee of creditors for certain actions
+The RP is prohibited from taking certain significant actions without first obtaining the prior approval of the CoC, which requires a 66% majority vote. These actions include:
+Raising any interim finance above a pre-decided amount.
+Creating any security interest over the assets of the corporate debtor.
+Changing the capital structure of the company.
+Undertaking any related party transactions.
+Making any change in the management of the corporate debtor or its subsidiary. Any such action taken by the RP without CoC approval is considered void.
+Section 29: Preparation of information memorandum
+The RP is responsible for preparing an information memorandum containing all relevant information required by a prospective resolution applicant to formulate a resolution plan. This information is provided to applicants who undertake to maintain confidentiality and protect the corporate debtor's intellectual property .
+Section 29A: Persons not eligible to be resolution applicant
+This crucial section specifies a list of persons who are ineligible to submit a resolution plan. The objective is to prevent individuals who may have contributed to the company's downfall from regaining control. Ineligible persons include, among others:
+An undischarged insolvent.
+A wilful defaulter.
+A person who has an account, or is a promoter of a company with an account, that has been classified as a Non-Performing Asset (NPA) for at least one year.
+A person convicted for certain specified offences punishable with imprisonment for two years or more .
+A person who is disqualified from acting as a director under the Companies Act, 2013.
+A person who has executed a guarantee in favour of a creditor for a corporate debtor in CIRP, where that guarantee has been invoked and remains unpaid.
+Any "connected person," which includes promoters, persons in management, holding companies, subsidiary companies, associate companies, or related parties of any of the ineligible persons mentioned above .
+Section 30: Submission of resolution plan
+A resolution applicant must submit a plan to the RP along with an affidavit confirming their eligibility under Section 29A. The RP examines the plan to ensure it complies with the Code's requirements, including:
+Prioritizing the payment of CIRP costs in full.
+Ensuring that operational creditors receive an amount that is not less than what they would have received in a liquidation scenario .
+Ensuring financial creditors who dissented from the plan also receive at least their liquidation value. The CoC may then approve a resolution plan by a vote of not less than 66% of the voting share.
+Section 31: Approval of resolution plan
+Once the CoC approves a plan, it is submitted to the Adjudicating Authority. If the Authority is satisfied that the plan meets all the requirements of the Code, it will approve the plan by order. Upon approval, the plan becomes legally binding on the corporate debtor, its employees, members, creditors (including government authorities), and all other stakeholders . The moratorium order ceases to have effect once the plan is approved.
+Section 32: Appeal
+Any appeal against an order of the Adjudicating Authority approving a resolution plan must be filed with the National Company Law Appellate Tribunal (NCLAT) on the grounds laid down in Section 61(3) of the Code.
+Section 32A: Liability for prior offences
+This section grants the corporate debtor a "clean slate" upon the approval of a resolution plan that results in a change of management. The liability of the corporate debtor for any offence committed before the start of the CIRP ceases, and the company cannot be prosecuted for such past offences. This immunity, however, does not extend to the individuals (such as promoters, directors, or officers) who were responsible for the offence; they continue to be liable for prosecution . Furthermore, no action can be taken against the property of the corporate debtor for a past offence if that property is covered under the approved resolution plan.
+Section 33: Initiation of liquidation
+The Adjudicating Authority (NCLT) is required to pass a liquidation order under the following circumstances:
+If a resolution plan is not received within the maximum time period allowed for CIRP.
+If the Adjudicating Authority rejects a resolution plan for not complying with the Code's requirements.
+If the Committee of Creditors (CoC), with a vote of at least 66% of the voting share, decides at any time before the confirmation of a resolution plan to liquidate the corporate debtor .
+If a corporate debtor contravenes the terms of an approved resolution plan and an affected person makes an application for a liquidation order. Once the order is passed, a public announcement is made, and no new suits can be instituted by or against the corporate debtor, though the liquidator can initiate proceedings with the NCLT's approval.
+Section 34: Appointment of liquidator and fee to be paid
+Typically, the Resolution Professional who conducted the CIRP will be appointed as the liquidator, provided they give written consent. However, the Adjudicating Authority may replace them if the resolution plan they submitted was rejected for non-compliance or if the IBBI recommends a replacement . Upon the liquidator's appointment, all powers of the board of directors and other management personnel cease and are vested in the liquidator.
+Section 35: Powers and duties of liquidator
+The liquidator has extensive powers and duties, which are subject to the directions of the Adjudicating Authority. Key responsibilities include:
+Verifying the claims of all creditors.
+Taking custody and control of all assets and properties of the corporate debtor.
+Protecting, preserving, and selling the movable and immovable assets of the debtor. Importantly, the liquidator is prohibited from selling assets to any person who is ineligible to be a resolution applicant under Section 29A.
+Carrying on the business of the corporate debtor if necessary for its beneficial liquidation.
+Investigating the financial affairs of the debtor to identify any undervalued or preferential transactions.
+Distributing the proceeds from the sale of assets in accordance with the provisions of the Code.
+Section 36: Liquidation estate
+The liquidator is responsible for forming a liquidation estate, which comprises all assets of the corporate debtor. This estate includes all property owned by the debtor, tangible and intangible assets (like intellectual property), and any assets recovered from avoidance proceedings . However, certain assets are explicitly excluded from this estate, most notably:
+Assets owned by a third party but in the possession of the corporate debtor (e.g., assets held in trust) .
+All sums due to any workman or employee from provident funds, pension funds, and gratuity funds.
+Assets of any Indian or foreign subsidiary of the corporate debtor.
+Sections 37-42: Claims Process in Liquidation
+This set of sections formalizes the process of handling creditor claims during liquidation.
+Consolidation of Claims (Sec 38): The liquidator must receive or collect all claims from creditors within 30 days from the start of the liquidation process.
+Verification and Admission (Sec 39-40): The liquidator verifies all submitted claims and may either admit or reject them, in whole or in part, providing written reasons for any rejection.
+Valuation and Appeal (Sec 41-42): The liquidator determines the value of the admitted claims. Any creditor who is aggrieved by the liquidator's decision on their claim can appeal to the Adjudicating Authority within 14 days.
+Sections 43-51: Avoidance of Transactions
+These sections grant the liquidator the power to review and apply to the Adjudicating Authority to reverse certain transactions made by the corporate debtor before the insolvency began, in order to maximize the assets available for distribution.
+Preferential Transactions (Sec 43): Transactions that give a preference to a creditor, surety, or guarantor, putting them in a better position than they would have been otherwise. The "look-back" period for such transactions is two years for related parties and one year for others before the insolvency commencement date.
+Undervalued Transactions (Sec 45): Transactions where the debtor made a gift or transferred an asset for a consideration significantly less than its value. The look-back period is also two years for related parties and one year for others.
+Transactions Defrauding Creditors (Sec 49): An undervalued transaction that was deliberately entered into by the debtor to keep assets out of the reach of creditors. The NCLT can issue orders to restore the position as if the transaction never occurred .
+Extortionate Credit Transactions (Sec 50): Credit transactions involving exorbitant payments by the debtor that were entered into within two years preceding the insolvency commencement date. The NCLT can set aside or modify the terms of such debts.
+Section 52: Secured creditor in liquidation proceedings
+A secured creditor has two choices during liquidation:
+Relinquish Security Interest: The creditor can give up their security interest over an asset and hand it over to the liquidation estate. In this case, they will receive proceeds from the sale of assets as per the priority order in Section 53.
+Realise Security Interest: The creditor can choose to enforce their security interest on their own, outside of the liquidation process. If the sale of the asset yields more than the debt owed, the surplus must be turned over to the liquidator. If the proceeds are insufficient to cover the debt, the remaining unpaid amount is treated as an unsecured debt and is paid according to the priority in Section 53.
+Section 53: Distribution of assets
+This section is one of the cornerstones of the Code, establishing the "waterfall mechanism"—the strict order of priority for distributing the proceeds from the liquidation estate. The order is as follows:
+Insolvency resolution process and liquidation costs.
+Workmen's dues (for the 24 months preceding commencement) and debts owed to secured creditors who chose to relinquish their security (these two rank equally).
+Wages and unpaid dues to employees (other than workmen) for the 12 months preceding commencement.
+Financial debts owed to unsecured creditors.
+Dues to the Central and State Governments (for the 2 years preceding commencement) and any remaining debts of secured creditors after enforcing their security.
+Any other remaining debts and dues.
+Preference shareholders.
+Equity shareholders or partners. Debts within the same class rank equally and are paid in full; if funds are insufficient, they are paid in equal proportion.
+
+
+Section 54: Dissolution of corporate debtor
+After the assets of the corporate debtor have been completely liquidated, the liquidator will make an application to the Adjudicating Authority for the dissolution of the company. The Authority will then pass an order for the corporate debtor to be dissolved, and a copy of the order is sent to the relevant registration authority .
+Section 54A: Corporate debtors eligible for pre-packaged insolvency resolution process
+An application for PPIRP can only be made for a corporate debtor classified as an MSME under the MSME Development Act, 2006. To be eligible, the corporate debtor must meet several conditions:
+It must not have undergone a PPIRP or CIRP within the last three years.
+It must not currently be undergoing a CIRP, and no liquidation order should be in effect against it.
+It must be eligible to submit a resolution plan under the criteria of Section 29A.
+The majority of its directors or partners must declare that the PPIRP is not being initiated to defraud any person.
+Its members must pass a special resolution (or partners must pass a resolution with a three-fourths majority) approving the filing for PPIRP.
+Crucially, financial creditors who are not related parties, representing at least 66% in value of the financial debt, must approve both the proposal to file for PPIRP and the name of the proposed Resolution Professional (RP).
+Before seeking creditor approval, the debtor must prepare a "base resolution plan".
+Section 54C: Application to initiate pre-packaged insolvency resolution process
+Once the eligibility criteria are met, the corporate debtor (as a corporate applicant) may file an application with the Adjudicating Authority (NCLT) to initiate the PPIRP. The application must be accompanied by all necessary approvals from financial creditors, shareholder resolutions, and the report of the proposed RP confirming eligibility. The NCLT has 14 days to either admit or reject the application.
+Section 54D: Time-limit for completion of pre-packaged insolvency resolution process
+The PPIRP is a swift process with strict timelines:
+The entire process must be completed within 120 days from the commencement date.
+The RP must submit a resolution plan approved by the CoC to the NCLT within 90 days from the commencement date.
+Sections 54E & 54H: Moratorium and Management of Affairs
+Upon admission of the application, the NCLT declares a moratorium (similar to the one in CIRP under Section 14) and appoints the RP. However, unlike in CIRP, the management of the corporate debtor's affairs continues to vest in its existing Board of Directors or partners. This "debtor-in-possession" model allows the company to run its own operations under the supervision of the RP, who is responsible for monitoring the business and ensuring compliance.
+Section 54J: Vesting management of corporate debtor with resolution professional
+The Committee of Creditors (CoC) retains the power to shift control. If the CoC resolves by a vote of at least 66% of the voting shares that management should be vested with the RP, it can apply to the NCLT. If the NCLT finds that the debtor's affairs have been conducted in a fraudulent manner or there has been gross mismanagement, it will pass an order transferring management to the RP .
+Section 54K: Consideration and approval of resolution plan
+The process for approving a resolution plan in PPIRP is unique:
+Base Resolution Plan: The corporate debtor first submits its "base resolution plan" to the CoC.
+Approval without Impairment: If the CoC approves this base plan and it does not impair any claims of operational creditors (meaning it provides for full payment of their confirmed claims), the plan can be sent directly to the NCLT for approval.
+Invitation for Competing Plans: If the base plan is either rejected by the CoC or it does impair the claims of operational creditors, the RP must invite prospective resolution applicants to submit competing plans.
+Selection of Plan: The CoC evaluates the competing plans against the base plan. If a competing plan is deemed "significantly better," it may be selected. Otherwise, the best competing plan and the base plan go through a process to select the superior one, which is then put to a vote.
+Final Approval: Any resolution plan requires the approval of the CoC by a vote of not less than 66% of the voting shares before it can be submitted to the NCLT.
+Sections 54L, 54N & 54-O: Plan Approval, Termination, and Conversion to CIRP
+Approval (Sec 54L): The NCLT will approve the plan if it complies with the Code, and the plan becomes legally binding on all stakeholders.
+Termination (Sec 54N): The PPIRP can be terminated by the NCLT if the CoC fails to approve a resolution plan within the specified 90-day timeline.
+Conversion to CIRP (Sec 54-O): The CoC can also, at any time before a plan is approved, resolve by a 66% vote to terminate the PPIRP and initiate a full CIRP for the corporate debtor. The NCLT will then pass an order to this effect, effectively converting the process.
+Sections 55 & 57: Fast Track Process and Initiation
+A Fast Track Corporate Insolvency Resolution Process (FTCIRP) is an accelerated version of the standard CIRP. An application for this process can be made for corporate debtors that fall into specific categories, such as those with assets and income below a level notified by the Central Government. The application must be filed with proof of default and information establishing the debtor's eligibility for the fast-track route .
+Section 56: Time period for completion
+The FTCIRP must be completed within 90 days from the insolvency commencement date. This period can be extended by the Adjudicating Authority only once, by a further period not exceeding 45 days, if instructed by the Committee of Creditors with a 75% vote.
+Section 58: Applicability of Chapter II
+The provisions and processes of the standard Corporate Insolvency Resolution Process (as detailed in Chapter II) apply to the fast-track process, with modifications as required by the context.
+Chapter V: Voluntary Liquidation of Corporate Persons
+Section 59: Voluntary liquidation of corporate persons
+This section outlines the process for a solvent corporate person to voluntarily wind up its affairs. This process can only be initiated if the corporate person has not committed any default. The key procedural requirements are:
+A declaration from the majority of directors verified by an affidavit, stating that they have fully enquired into the company's affairs and have formed the opinion that the company either has no debt or will be able to pay its debts in full from the proceeds of its assets. The declaration must also confirm that the liquidation is not intended to defraud any person .
+Within four weeks of this declaration, the members of the company must pass a special resolution to liquidate the company voluntarily and appoint an insolvency professional to act as the liquidator.
+If the company owes any debt, creditors representing two-thirds in value of the total debt must approve this resolution within seven days of it being passed. The provisions of the liquidation process (Sections 35 to 53) apply to voluntary liquidation with necessary modifications. Once the affairs are completely wound up, the liquidator applies to the Adjudicating Authority for the dissolution of the corporate person.
+Chapter VI: Adjudicating Authority for Corporate Persons
+Section 60: Adjudicating Authority for corporate persons
+This section establishes the National Company Law Tribunal (NCLT) as the Adjudicating Authority for all insolvency and liquidation matters concerning corporate persons and their personal guarantors. A crucial provision states that if a CIRP or liquidation of a corporate debtor is pending before an NCLT, any related application for the insolvency or bankruptcy of that debtor's personal guarantor must be filed before the same NCLT bench.
+Sections 61 & 62: Appeals
+Appeal to NCLAT (Sec 61): Any person aggrieved by an order of the NCLT can file an appeal with the National Company Law Appellate Tribunal (NCLAT) within 30 days (extendable by a maximum of 15 days) .
+Appeal to Supreme Court (Sec 62): An appeal from an NCLAT order on a question of law can be filed with the Supreme Court within 45 days.
+Sections 63, 65 & 66: Jurisdiction and Wrongful Conduct
+Bar of Jurisdiction (Sec 63): Civil courts are barred from having jurisdiction over any matter in which the NCLT or NCLAT is empowered to pass an order under the Code.
+Fraudulent Initiation (Sec 65): If any person initiates insolvency proceedings fraudulently or with malicious intent (for a purpose other than resolving insolvency), the NCLT can impose a heavy penalty, ranging from one lakh to one crore rupees.
+Fraudulent or Wrongful Trading (Sec 66): If, during the CIRP or liquidation, it is found that the business was conducted with an intent to defraud creditors (fraudulent trading), the NCLT can order any person who was knowingly a party to make contributions to the debtor's assets. For wrongful trading, if a director knew or should have known that there was no reasonable prospect of avoiding insolvency and failed to exercise due diligence to minimize losses to creditors, they can be held personally liable to contribute to the assets .
+Chapter VII: Offences and Penalties
+This chapter specifies punishments for various offences related to the corporate insolvency process. The penalties generally involve both imprisonment and substantial fines.
+Section 68: Punishment for concealment of property: Imprisonment from three to five years and a fine for any officer of the debtor who wilfully conceals property, destroys or falsifies books, or commits similar fraudulent acts.
+Section 69: Punishment for transactions defrauding creditors: Imprisonment from one to five years and a fine for an officer who makes a fraudulent transfer or gift of the debtor's property .
+Section 70: Punishment for misconduct during CIRP: Imprisonment from three to five years and a fine for an officer who fails to disclose information or deliver property to the Resolution Professional. This section also prescribes punishment for an insolvency professional who deliberately contravenes the Code's provisions.
+Section 74: Punishment for contravention of moratorium or resolution plan: Imprisonment and fines for any officer, creditor, or other person who knowingly violates the moratorium (Section 14) or wilfully contravenes the terms of an approved resolution plan .
+Sections 75-77A: Punishment for false information: Fines and/or imprisonment for any person who furnishes false information in an application to initiate CIRP, fresh start, or pre-packaged insolvency processes.
+Section 78: Application
+This Part applies to individuals and partnership firms where the amount of default is not less than one thousand rupees ($₹1,000$). The Central Government has the power to notify a higher minimum default amount, up to a maximum of one lakh rupees ($₹1,00,000$)1.
+Section 79: Definitions
+This section defines key terms applicable to individual and firm insolvency. The most significant distinctions from the corporate insolvency part are:
+"Adjudicating Authority": For individuals and partnership firms, the Adjudicating Authority is the Debt Recovery Tribunal (DRT), not the NCLT2.
+"Excluded Assets": These are assets that are protected and cannot be seized as part of the debtor's estate. They include unencumbered tools, books, and vehicles necessary for employment or business; basic household furniture and provisions; personal ornaments of religious significance; and a life insurance policy or pension plan 3.
+"Excluded Debt": Certain debts cannot be discharged through the insolvency process. These include liabilities to pay court-imposed fines, damages for negligence, maintenance payments to any person, and student loans 4.
+"Qualifying Debt": This refers to a specific category of debt eligible for discharge under the "Fresh Start Process." It is a liquidated sum owed by the debtor but does not include secured debts or debts incurred within three months prior to the application date 5.
+Chapter II: Fresh Start Process
+This chapter provides a non-adversarial process for individuals with minimal assets and income to obtain a discharge from their qualifying debts, allowing them to make a fresh start.
+Section 80: Eligibility for making an application
+A debtor is entitled to apply for a fresh start if they are unable to pay their debts and meet all of the following stringent conditions:
+The gross annual income of the debtor does not exceed sixty thousand rupees ($₹60,000$)6.
+The aggregate value of the debtor's assets does not exceed twenty thousand rupees ($₹20,000$)7.
+The aggregate value of their qualifying debts does not exceed thirty-five thousand rupees ($₹35,000$)8.
+The debtor is not an undischarged bankrupt and does not own a dwelling unit9.
+No previous fresh start order has been made for them in the preceding 12 months10.
+Sections 81, 82, & 83: Application and Examination
+A debtor who meets the eligibility criteria can file an application with the DRT, either personally or through a Resolution Professional (RP).
+Interim-Moratorium (Sec 81): As soon as the application is filed, an interim-moratorium automatically commences, which stays any pending legal actions against the debtor and prevents creditors from initiating new ones regarding the debts 11.
+Appointment and Report of RP (Sec 82-83): The DRT appoints an RP, who then has 10 days to examine the application and submit a report recommending its acceptance or rejection. The RP will recommend rejection if the debtor does not meet the eligibility criteria or has made a false representation 12121212.
+Sections 84 & 85: Admission of Application and Effect
+Based on the RP's report, the DRT will either admit or reject the application within 14 days. If the application is admitted:
+A full moratorium begins and lasts for a period of 180 days13.
+During the moratorium, all legal actions concerning any debt are stayed, and creditors cannot initiate new proceedings.
+The debtor faces certain restrictions, including not being able to dispose of assets, act as a company director, or travel abroad without the DRT's permission 14.
+Sections 86, 87 & 91: Objections and Revocation
+Creditor Objections (Sec 86-87): Creditors have 10 days from the admission order to file objections with the RP regarding the inclusion or amount of a debt. The RP decides on these objections, and the decision can be appealed to the DRT.
+Revocation of Order (Sec 91): The RP can apply to the DRT to revoke the fresh start order if the debtor’s financial circumstances improve, making them ineligible, or if the debtor acts in bad faith or violates the moratorium restrictions. If revoked, the moratorium ends immediately.
+Section 92: Discharge order
+If the 180-day moratorium period is completed without the order being revoked, the RP submits a final list of qualifying debts to the DRT. The DRT then passes a discharge order. This order formally releases the debtor from:
+The qualifying debts listed by the RP15.
+Any associated penalties and interest that accrued on those debts from the application date to the discharge date 16.
+This discharge order, however, does not release any other person, such as a guarantor, from their liability in respect of the same debts17.
+Chapter III: Insolvency Resolution Process
+This chapter outlines the formal process for resolving the insolvency of an individual or a partnership firm, focusing on the creation and implementation of a repayment plan. This process is distinct from the "Fresh Start Process" and applies to debtors who do not meet the low-income/asset criteria of that process.
+Sections 94 & 95: Application to initiate insolvency resolution process
+The process can be initiated by an application to the Adjudicating Authority (the Debt Recovery Tribunal or DRT).
+Application by Debtor (Sec 94): A debtor who has committed a default can apply to initiate the process. If the debtor is a partner in a firm, the application concerning the firm's debts must be filed jointly with all or a majority of the partners . A debtor cannot apply if they are already undergoing another insolvency or bankruptcy process.
+Application by Creditor (Sec 95): A creditor can also initiate the process against a debtor by filing an application with the DRT. The application must include details of the debt and evidence of the default. The creditor is required to provide a copy of the application to the debtor.
+Section 96: Interim-moratorium
+An interim-moratorium begins automatically on the date an application is filed under either Section 94 or 95. This moratorium immediately provides temporary relief to the debtor by:
+Staying any pending legal action or proceeding against the debtor in respect of any debt.
+Prohibiting creditors from initiating any new legal action or proceedings concerning any debt. This interim-moratorium remains in effect until the DRT either admits or rejects the application.
+Sections 97, 98 & 99: Appointment of Resolution Professional and Report
+The DRT appoints a Resolution Professional (RP) to oversee the process. The RP's first task is to examine the application and, within ten days of their appointment, submit a report to the DRT recommending either its acceptance or rejection. The RP has the power to seek further information from the debtor or creditor to verify the details of the application.
+Sections 100 & 101: Admission of Application and Moratorium
+Based on the RP's report, the DRT will pass an order within 14 days, either admitting or rejecting the application.
+Admission: If the application is admitted, a full moratorium commences. This moratorium lasts for 180 days or until an order on the repayment plan is passed, whichever is earlier. During this period, all legal proceedings regarding debts are stayed, and the debtor is barred from transferring or disposing of any assets.
+Rejection: If the DRT rejects the application (for instance, if it was filed with fraudulent intent), the order will specify that the creditor is entitled to file for a bankruptcy order against the debtor.
+Sections 102-105: Public Notice, Claims, and Repayment Plan
+Following the admission of the application, the RP's focus shifts to formulating a repayment plan.
+Notice and Claims (Sec 102-104): The DRT issues a public notice inviting all creditors to submit their claims to the RP. The RP then prepares a comprehensive list of all creditors within 30 days.
+Repayment Plan (Sec 105): The debtor, working in consultation with the RP, prepares a repayment plan. This plan is a formal proposal to all creditors for restructuring the debtor's debts and financial affairs. It may involve the RP managing the debtor's business or selling assets to generate funds for repayment .
+Sections 106-115: Meeting of Creditors and Approval of the Plan
+The repayment plan is presented to the creditors for their approval.
+Meeting of Creditors (Sec 107-108): The RP convenes a meeting of all creditors, where the repayment plan is discussed. The creditors have the right to approve, reject, or suggest modifications to the plan (with the debtor's consent).
+Voting and Approval (Sec 111): For a repayment plan to be approved, it must receive the support of a majority of more than three-fourths (i.e., >75%) in value of the creditors who are present and voting in the meeting.
+Effect of Approval (Sec 114-115): The RP submits a report on the meeting's outcome to the DRT. If the plan was approved, the DRT passes an order making it legally binding on the debtor and all creditors mentioned in the plan. If the plan is rejected, the debtor and creditors become entitled to file for a bankruptcy order.
+Sections 116-119: Implementation, Completion, and Discharge
+Implementation and Supervision (Sec 116): The RP is responsible for supervising the implementation of the approved repayment plan.
+Completion or Premature End (Sec 117-118): If the plan is fully implemented, the RP submits a completion report. If the debtor fails to implement the plan as required, the plan ends prematurely, and the unsatisfied creditors or the debtor can then apply for a bankruptcy order.
+Discharge Order (Sec 119): Once the obligations under the repayment plan are fulfilled, the RP can apply to the DRT for a discharge order. This order formally releases the debtor from all debts covered by the plan, providing a final resolution
+Chapter IV: Bankruptcy Order for Individuals and Partnership Firms
+This chapter details the formal bankruptcy process, which is initiated when an individual's or firm's insolvency resolution process fails. Bankruptcy is a more stringent proceeding that leads to the appointment of a trustee to administer and distribute the debtor's assets.
+Section 121: Application for bankruptcy
+An application to the Adjudicating Authority (the DRT) for declaring a debtor bankrupt can be filed by either the debtor or a creditor. However, it can only be filed after the failure of an insolvency resolution process, specifically when the DRT has passed an order confirming:
+The rejection of an application for insolvency resolution due to fraudulent intent by the debtor.
+The rejection of a repayment plan by the committee of creditors.
+The premature failure to implement an approved repayment plan. The bankruptcy application must be filed within three months of such an order.
+Sections 122 & 123: Application by debtor and creditor
+The application for bankruptcy must be supported by the records from the failed insolvency resolution process.
+Creditor's Application (Sec 123): If a creditor's debt is secured, they must either agree to surrender the security to the bankruptcy estate for the benefit of all creditors or state that their application pertains only to the unsecured portion of the debt .
+Bankruptcy Trustee: In the application, either party may propose a registered insolvency professional to act as the bankruptcy trustee.
+Sections 124, 125, & 126: Moratorium and Bankruptcy Order
+Interim-Moratorium (Sec 124): Upon filing the application, an interim-moratorium immediately commences, staying all legal actions against the debtor's property until a bankruptcy order is passed .
+Appointment of Trustee (Sec 125): The DRT directs the IBBI to confirm the proposed bankruptcy trustee or nominate one.
+Bankruptcy Order (Sec 126): Within 14 days of the trustee's confirmation, the DRT passes a bankruptcy order. The date of this order becomes the official "bankruptcy commencement date."
+Section 128: Effect of bankruptcy order
+The bankruptcy order has immediate and significant legal effects:
+The estate of the bankrupt (all their non-excluded property and assets) automatically vests in the bankruptcy trustee. The trustee's role is to administer this estate for the benefit of the creditors.
+Creditors are prohibited from initiating any legal action against the bankrupt's property without the DRT's permission .
+The order does not prevent a secured creditor from realizing their security interest independently, but if they fail to act within 30 days of the bankruptcy commencement date, they are not entitled to claim interest on their debt.
+Sections 137 & 138: Completion of Administration and Discharge Order
+Completion (Sec 137): After the bankruptcy trustee has completed the administration and distribution of the bankrupt's estate, they submit a final report to the committee of creditors for approval.
+Discharge Order (Sec 138): The trustee must apply to the DRT for a discharge order one year after the bankruptcy commencement date (or earlier, if administration is completed sooner). The DRT then passes the order, formally discharging the bankrupt.
+Section 139: Effect of discharge
+The discharge order releases the bankrupt from all bankruptcy debts. However, the discharge is not absolute. The bankrupt is not released from:
+Any debt incurred through fraud or breach of trust.
+Any "excluded debt" (such as court-imposed fines, maintenance obligations, or student loans).
+Sections 140 & 141: Disqualifications and Restrictions on Bankrupt
+From the bankruptcy commencement date until they are discharged, the bankrupt is subject to strict disqualifications and restrictions.
+Disqualifications (Sec 140): A bankrupt is disqualified from being appointed as a trustee, acting as a public servant, or being elected to any public office or local authority .
+Restrictions (Sec 141): A bankrupt is restricted from acting as a director of a company, taking on further debt or creating charges on their estate without the trustee's approval, maintaining legal action regarding bankruptcy debts, and traveling overseas without the DRT's permission .
+Sections 145-148: Bankruptcy Trustee
+These sections provide the procedural framework for the office of the bankruptcy trustee, including rules for their replacement (requiring a 75% vote by the committee of creditors), resignation, and the filling of any vacancy. They also detail the formal release of the trustee from their duties after their role is complete or a new trustee has been appointed.
+Chapter V: Administration and Distribution of the Estate of the Bankrupt
+This chapter details the powers and duties of the bankruptcy trustee after a bankruptcy order is passed. It outlines the process of identifying, collecting, and distributing the bankrupt's assets to the creditors.
+Section 149 & 150: Functions of Trustee and Duties of Bankrupt
+Trustee's Functions (Sec 149): The bankruptcy trustee's role is defined by three core functions: (1) to investigate the financial affairs of the bankrupt, (2) to realize the estate (i.e., take control of and sell the assets), and (3) to distribute the proceeds to creditors .
+Bankrupt's Duties (Sec 150): The bankrupt is legally obligated to assist the trustee by providing all necessary information, attending meetings, and promptly notifying the trustee of any new property acquired or any increase in income that occurs after the bankruptcy commencement date but before discharge .
+Sections 154 & 155: The Estate of the Bankrupt
+Vesting of Estate (Sec 154): The estate of the bankrupt, which includes all their non-excluded property, automatically vests in the bankruptcy trustee as soon as the trustee is appointed. This transfer of ownership requires no formal conveyance or assignment document .
+Composition of Estate (Sec 155): The estate comprises all property belonging to the bankrupt at the start of the bankruptcy, as well as any property they acquire or that devolves upon them before they receive a discharge order. The estate does not include "excluded assets" (like tools of trade, essential household items) or property the bankrupt holds in trust for another person .
+Section 159: After-Acquired Property of Bankrupt
+The bankruptcy trustee has the right to claim any property that the bankrupt acquires or that devolves upon them after the bankruptcy commencement date but before the discharge order is passed. The trustee must serve a notice to claim this "after-acquired property" within 15 days of becoming aware of it. This ensures that any windfalls, such as inheritances, received by the bankrupt during this period become part of the estate for distribution to creditors .
+Sections 160-163: Onerous Property
+The bankruptcy trustee has the power to disclaim "onerous property." This refers to any unprofitable contract or any asset within the estate that is unsaleable, not easily saleable, or may create a liability (e.g., a lease on an unprofitable property with high rent). By disclaiming the property through a formal notice, the trustee terminates the bankrupt's rights and liabilities associated with it and is discharged from any personal liability themselves . Any person who suffers a financial loss as a result of this disclaimer is deemed to be a creditor to the extent of their loss.
+Sections 164-167: Avoidance of Transactions
+Similar to the corporate liquidation process, the bankruptcy trustee can apply to the Adjudicating Authority (DRT) to reverse certain transactions entered into by the debtor before the bankruptcy.
+Undervalued Transactions (Sec 164): Transactions made within the two years preceding the bankruptcy application where the bankrupt received significantly less value than what they provided. The DRT can declare such transactions void and order the property to be returned to the estate .
+Preference Transactions (Sec 165): Transactions that put a specific creditor in a better financial position than other creditors. The look-back period for these transactions is two years for associates of the bankrupt and six months for all others .
+Extortionate Credit Transactions (Sec 167): Any transaction for providing credit to the bankrupt within the two years before bankruptcy on terms that were exorbitant or unconscionable. The DRT has the power to set aside or vary the terms of such debts .
+Sections 171-173: Proof of Debt and Set-Off
+Proof of Debt (Sec 171): The trustee requires all creditors to submit a "proof of debt," which is a formal statement detailing their claim. If a creditor holds security but fails to submit proof within 30 days of notice, the trustee may sell the secured property free of that security.
+Mutual Credit and Set-Off (Sec 173): If there have been mutual dealings (where the bankrupt and a creditor owe money to each other), the trustee must take an account of these dealings. The sums are set off against each other, and only the final balance is either provable as a debt by the creditor or payable to the estate by the creditor .
+Sections 174, 176 & 178: Distribution of the Estate
+Dividends (Sec 174, 176): The trustee can distribute interim dividends to creditors whenever there are sufficient funds. Once the entire estate is realized, the trustee declares and distributes a final dividend. Any surplus remaining after all debts and costs are paid in full is returned to the bankrupt.
+Priority of Payments (Sec 178): The Code establishes a strict "waterfall mechanism" for the distribution of the estate's proceeds. The order of priority is as follows:
+The costs and expenses of the bankruptcy process.
+Workmen’s dues (for 24 months) and debts owed to secured creditors (ranking equally).
+Wages of other employees (for 12 months).
+Dues owed to the Central and State Governments (for 2 years).
+All other debts, including unsecured debts .
+Chapter VI: Adjudicating Authority for Individuals and Partnership Firms
+This chapter specifies the judicial bodies responsible for overseeing insolvency and bankruptcy proceedings for individuals and partnership firms.
+Sections 179-182: Adjudicating Authority and Appeals
+Adjudicating Authority (Sec 179): For individuals and partnership firms, the Adjudicating Authority is the Debt Recovery Tribunal (DRT), which has jurisdiction based on where the debtor resides or conducts business . The DRT is empowered to hear any suit, proceeding, or claim related to the individual's insolvency.
+Bar of Jurisdiction (Sec 180): Civil courts are explicitly barred from having jurisdiction over any matter that falls under the purview of the DRT or the DRAT under this Code.
+Appeals (Sec 181 & 182): Any appeal against an order from the DRT must be filed with the Debt Recovery Appellate Tribunal (DRAT) within 30 days. An appeal from a DRAT order on a question of law can be filed with the Supreme Court within 45 days.
+Chapter VII: Offences and Penalties
+This chapter outlines the punishments for fraudulent or malicious actions during the individual insolvency and bankruptcy processes.
+Section 184: Punishment for false information by debtor or creditor: If a debtor or creditor knowingly provides false information to the Resolution Professional, they face imprisonment for up to one year, a fine up to five lakh rupees, or both. Dishonestly accepting money or property in exchange for voting in favour of a repayment plan is also a punishable offence.
+Section 186: Punishment for misconduct by the bankrupt: A bankrupt who engages in misconduct—such as knowingly making false representations, concealing or destroying financial records, contravening the restrictions placed upon them, or failing to deliver property to the bankruptcy trustee—is subject to imprisonment for a term ranging from six months to two years, along with fines .
+Section 187: Punishment for misconduct by the bankruptcy trustee: If a bankruptcy trustee fraudulently misuses or retains any money or property from the bankrupt’s estate, or wilfully causes a loss to the estate, they can be imprisoned for up to three years and fined .
+Part IV: Regulation of Insolvency Professionals, Agencies and Information Utilities
+This Part establishes the core regulatory architecture of the insolvency ecosystem, headed by the Insolvency and Bankruptcy Board of India.
+Chapter I: The Insolvency and Bankruptcy Board of India (IBBI)
+Sections 188 & 189: Establishment and Constitution of the Board
+Establishment (Sec 188): This section formally establishes the Insolvency and Bankruptcy Board of India (IBBI) as the apex body for regulating the insolvency and bankruptcy framework in India. It is a corporate body with its head office in the National Capital Region.
+Constitution (Sec 189): The Board is appointed by the Central Government and consists of a Chairperson and ten members, including ex-officio representatives from the Ministry of Finance, Ministry of Corporate Affairs, Ministry of Law, and the Reserve Bank of India .
+Chapter II: Powers and Functions of The Board
+Section 196: Powers and functions of the Board
+This section details the extensive powers and responsibilities of the IBBI, which serves as the primary regulator. Its key functions include:
+Registration and Regulation: Registering, regulating, and specifying eligibility requirements for insolvency professional agencies (IPAs), insolvency professionals (IPs), and information utilities (IUs).
+Standard Setting: Laying down standards for the functioning of these entities and specifying the curriculum for the examination of IPs .
+Enforcement: Carrying out inspections and investigations into IPAs, IPs, and IUs and issuing directions or orders for compliance.
+Data Management: Collecting, maintaining, and publishing data and records related to insolvency and bankruptcy cases.
+Rule Making: Making regulations and guidelines on all matters related to insolvency and bankruptcy as required under the Code.
+Model Bye-Laws: The Board is empowered to create model bye-laws for IPAs to adopt, ensuring uniformity in standards of professional conduct, membership criteria, grievance redressal, and disciplinary proceedings .
+Civil Court Powers: For the purpose of its investigations, the Board has powers equivalent to a civil court, including summoning persons, enforcing their attendance, and examining them on oath .
+Chapter III: Insolvency Professional Agencies (IPAs)
+IPAs are the frontline regulators for insolvency professionals. They are responsible for admitting professionals as members and enforcing their code of conduct.
+Sections 199, 201 & 204: Registration and Functions of IPAs
+Registration: No entity can operate as an IPA without first obtaining a certificate of registration from the IBBI . The IBBI has the power to grant, renew, suspend, or cancel this registration for non-compliance or if it was obtained through misrepresentation .
+Functions: The primary functions of an IPA include:
+Granting membership to insolvency professionals who meet the eligibility criteria set out in its bye-laws.
+Laying down and enforcing standards of professional and ethical conduct for its members.
+Monitoring the performance of its members and redressing grievances filed against them.
+Suspending or canceling the membership of non-compliant professionals.
+Bye-Laws (Sec 205): Each IPA must frame its own bye-laws, which have to be consistent with the model bye-laws specified by the IBBI, to govern its members and functions.
+Chapter IV: Insolvency Professionals (IPs)
+IPs are licensed and regulated individuals who conduct the insolvency, liquidation, and bankruptcy processes under the Code.
+Sections 206, 207 & 208: Registration, Functions and Obligations of IPs
+Dual Requirement: To practice as an IP under the Code, a person must satisfy two conditions: (1) be enrolled as a member of an IPA, and (2) be registered with the IBBI .
+Functions: The IP's role is to manage and conduct the entire insolvency process, whether it is a corporate insolvency resolution, liquidation, fresh start, or bankruptcy process .
+Code of Conduct: Every IP must adhere to a strict code of conduct, which obligates them to act with diligence, comply with the bye-laws of their IPA, allow inspection of their records, and submit copies of all proceeding records to both their IPA and the IBBI .
+Chapter V: Information Utilities (IUs)
+IUs are regulated entities that serve as central repositories of financial information, helping to establish defaults with speed and accuracy.
+Sections 209, 210, 214 & 215: Registration and Obligations of IUs
+Registration: Similar to IPAs, no entity can function as an IU without a certificate of registration from the IBBI .
+Core Services & Obligations: The primary role of an IU is to create and store financial information in a universally accessible electronic format. Their key obligations include:
+Accepting electronic submissions of financial data.
+Ensuring the information is authenticated by all concerned parties before it is stored.
+Providing access to this authenticated information to any person who is authorized to access it.
+Submission of Information: Financial creditors are mandated to submit financial information and details of any security interests to the IU. Operational creditors may also submit financial information .
+Chapter VI: Inspection and Investigation
+This chapter establishes the disciplinary framework for the entities and professionals regulated by the IBBI.
+Sections 217, 218, & 220: Complaints, Investigation, and Disciplinary Action
+Complaint and Investigation: Any person can file a complaint with the IBBI against an IPA, IP, or IU. If the IBBI has reasonable grounds to believe a provision of the Code has been contravened, it can order an investigation.
+Disciplinary Committee: The IBBI has a disciplinary committee (composed of its whole-time members) to review investigation reports.
+Penalties: If the committee finds that a contravention has occurred, it has the power to impose significant penalties, which can include:
+Suspending or canceling the registration of the entity or professional.
+Imposing a monetary penalty of up to three times the amount of the loss caused or unlawful gain made .
+Ordering the disgorgement (giving up) of any unlawful gains.
+Chapter VII: Finance, Accounts and Audit
+This chapter details the financial structure of the IBBI.
+Board's Fund (Sec 222): The "Fund of the Insolvency and Bankruptcy Board" is established, consisting of grants from the Central Government and fees collected by the Board. This fund is used to cover the Board's operational expenses, including salaries and other costs related to its functions .
+Accounts and Audit (Sec 223): The Board is required to maintain proper accounts and prepare an annual statement. These accounts must be audited by the Comptroller and Auditor-General of India (CAG). The audited report is then laid before both Houses of Parliament .
+Part V: Miscellaneous
+This final part of the Code contains various enabling provisions, clarifies the Code's relationship with other laws, establishes financial and governance backstops, and details the amendments to other statutes necessary to create a cohesive insolvency framework.
+Sections 225-227: Powers of the Central Government
+The Central Government retains significant powers to guide and oversee the insolvency framework:
+Power to Issue Directions (Sec 225): The Government can issue written directions on questions of policy to the IBBI, which the Board is bound to follow.
+Power to Supersede Board (Sec 226): In extraordinary circumstances, such as a grave emergency or persistent non-compliance by the IBBI, the Central Government has the power to supersede the Board for a period of up to six months and appoint an administrator in its place.
+Power to Notify Financial Service Providers (Sec 227): This is a crucial enabling provision that allows the Central Government, in consultation with financial sector regulators, to bring specific categories of financial service providers (FSPs) like Non-Banking Financial Companies (NBFCs) under the purview of the Code for the purpose of their insolvency and liquidation.
+Sections 231, 238 & 238A: Jurisdictional and Overriding Provisions
+These sections establish the legal supremacy and scope of the Code.
+Bar of Jurisdiction (Sec 231): No civil court has jurisdiction to entertain any suit or proceeding on matters that the Adjudicating Authority (NCLT or DRT) or the IBBI is empowered to decide.
+Overriding Effect (Sec 238): This is a critical non-obstante clause. It states that the provisions of the IBC shall have effect "notwithstanding anything inconsistent therewith contained in any other law for the time being in force." This provision gives the Code an overriding effect over any other conflicting legislation.
+Limitation (Sec 238A): The Limitation Act, 1963, which prescribes time limits for filing legal actions, is made applicable to all proceedings under the Code before the NCLT, NCLAT, DRT, and DRAT.
+Sections 234 & 235: Cross-Border Insolvency
+These sections provide a framework for cooperation with other countries.
+The Central Government can enter into reciprocal agreements with foreign governments to enforce the provisions of the Code.
+A resolution professional, liquidator, or bankruptcy trustee can apply to the Adjudicating Authority to issue a letter of request to a court in a country with which India has such an agreement, seeking assistance in matters related to the debtor's assets situated abroad .
+Section 236: Trial of Offences by Special Court
+All offences under the IBC are to be tried by the Special Court established under the Companies Act, 2013. A court can only take cognizance of an offence based on a complaint filed by the IBBI, the Central Government, or a person authorized by them .
+Section 243: Repeal of Certain Enactments
+The Code formally repeals two older personal insolvency laws:
+The Presidency Towns Insolvency Act, 1909
+The Provincial Insolvency Act, 1920 However, any proceedings that were already pending under these old acts at the time of the Code's commencement continue to be governed by those acts until their disposal.
+The Schedules (First to Twelfth)
+The Schedules of the Code detail the amendments made to various other laws to ensure they are aligned with the new insolvency regime. The most significant amendments include:
+Fifth Schedule (Amendment to the DRT Act, 1993): This amends the DRT Act to formally grant Debt Recovery Tribunals the jurisdiction to act as the Adjudicating Authority for the insolvency and bankruptcy of individuals and partnership firms as laid out in Part III of the Code.
+Seventh Schedule (Amendment to the SARFAESI Act, 2002): This amendment clarifies that any action taken by secured creditors under the SARFAESI Act is subject to the provisions of the IBC. This reinforces the IBC's overriding effect, especially the moratorium under Section 14.
+Eighth Schedule (Amendment to the Sick Industrial Companies (SICA) Repeal Act, 2003): This amendment caused all pending proceedings before the Board for Industrial and Financial Reconstruction (BIFR) and the Appellate Authority (AAIFR) to abate (terminate). It provided a window for companies whose cases were abated to file for insolvency under the IBC .
+Eleventh Schedule (Amendment to the Companies Act, 2013): This is the most extensive schedule. It omits and amends numerous sections of the Companies Act related to winding up to avoid conflict and overlap with the IBC. For example, "inability to pay debts" was removed as a ground for winding up by the Tribunal, as this is now the exclusive domain of the IBC. The provisions also ensure that Company Liquidators appointed under the Companies Act must be insolvency professionals registered under the IBC.
+Twelfth Schedule: This schedule lists various Central Acts (e.g., Income-tax Act, Prevention of Corruption Act, SEBI Act). A conviction for an offence under any of these Acts with imprisonment of two or more years is a ground for disqualification from being a resolution applicant under Section 29A.
+
+

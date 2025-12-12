@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG + Dual Search System</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f5f5f5; }
+        .header { background: #2c3e50; color: white; padding: 20px; text-align: center; }
+        .header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        .status-bar { background: #ecf0f1; padding: 10px; text-align: center; border-bottom: 1px solid #bdc3c7; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        .search-panel { background: white; border-radius: 10px; padding: 30px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .query-input { width: 100%; padding: 15px; border: 2px solid #ddd; border-radius: 8px; font-size: 16px; margin-bottom: 20px; }
+        .options { display: flex; gap: 20px; margin-bottom: 20px; flex-wrap: wrap; }
+        .option { display: flex; align-items: center; gap: 8px; }
+        .search-btn { background: #3498db; color: white; border: none; padding: 15px 30px; border-radius: 8px; font-size: 18px; cursor: pointer; width: 100%; }
+        .search-btn:hover { background: #2980b9; }
+        .search-btn:disabled { background: #95a5a6; cursor: not-allowed; }
+        .results-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 20px; }
+        .result-panel { background: white; border-radius: 10px; padding: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .result-header { font-size: 1.2em; font-weight: bold; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 2px solid #eee; }
+        .result-content { max-height: 400px; overflow-y: auto; }
+        .result-item { margin-bottom: 15px; padding: 10px; background: #f8f9fa; border-radius: 5px; }
+        .result-title { font-weight: bold; color: #2c3e50; margin-bottom: 5px; }
+        .result-url { color: #27ae60; font-size: 0.9em; margin-bottom: 5px; }
+        .result-text { color: #555; line-height: 1.4; }
+        .loading { text-align: center; padding: 20px; color: #7f8c8d; }
+        .error { color: #e74c3c; background: #fdf2f2; padding: 10px; border-radius: 5px; }
+        .status-indicator { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 8px; }
+        .status-online { background: #27ae60; }
+        .status-offline { background: #e74c3c; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🚀 RAG + Dual Search System</h1>
+        <p>Enhanced Legal Research with Local Documents & Web Search</p>
+    </div>
+    
+    <div class="status-bar">
+        <span id="status-text">🔄 Checking system status...</span>
+    </div>
+    
+    <div class="container">
+        <div class="search-panel">
+            <h2>🔍 Legal Research Query</h2>
+            <textarea id="query-input" class="query-input" placeholder="Enter your legal research question here..." rows="3"></textarea>
+            
+            <div class="options">
+                <div class="option">
+                    <input type="checkbox" id="rag-check" checked>
+                    <label for="rag-check">📚 Local RAG Documents</label>
+                </div>
+                <div class="option">
+                    <input type="checkbox" id="tavily-check" checked>
+                    <label for="tavily-check">🌐 Tavily Web Search</label>
+                </div>
+                <div class="option">
+                    <input type="checkbox" id="serper-check" checked>
+                    <label for="serper-check">🔍 Google Serper Search</label>
+                </div>
+                <div class="option">
+                    <input type="checkbox" id="parallel-check" checked>
+                    <label for="parallel-check">⚡ Parallel Processing</label>
+                </div>
+            </div>
+            
+            <button id="search-btn" class="search-btn" onclick="performSearch()">🚀 Start Comprehensive Search</button>
+        </div>
+        
+        <div id="results-container" class="results-container"></div>
+    </div>
+
+    <script>
+        // Check system status on load
+        checkStatus();
+        setInterval(checkStatus, 30000); // Check every 30 seconds
+        
+        function checkStatus() {
+            fetch('/api/status')
+                .then(response => response.json())
+                .then(data => {
+                    const statusText = document.getElementById('status-text');
+                    let status = '';
+                    
+                    status += `RAG Server: ${data.rag_server ? '✅' : '❌'} | `;
+                    status += `Tavily: ${data.tavily_ready ? '✅' : '⚠️'} | `;
+                    status += `Serper: ${data.serper_ready ? '✅' : '⚠️'}`;
+                    
+                    statusText.innerHTML = status;
+                })
+                .catch(error => {
+                    document.getElementById('status-text').innerHTML = '❌ Status check failed';
+                });
+        }
+        
+        function performSearch() {
+            const query = document.getElementById('query-input').value.trim();
+            if (!query) {
+                alert('Please enter a search query!');
+                return;
+            }
+            
+            const engines = [];
+            if (document.getElementById('rag-check').checked) engines.push('rag');
+            if (document.getElementById('tavily-check').checked) engines.push('tavily');
+            if (document.getElementById('serper-check').checked) engines.push('serper');
+            
+            if (engines.length === 0) {
+                alert('Please select at least one search engine!');
+                return;
+            }
+            
+            const parallel = document.getElementById('parallel-check').checked;
+            
+            // Disable search button and show loading
+            const searchBtn = document.getElementById('search-btn');
+            searchBtn.disabled = true;
+            searchBtn.innerHTML = '🔄 Searching...';
+            
+            // Clear previous results
+            document.getElementById('results-container').innerHTML = '<div class="loading">🔍 Performing comprehensive search...</div>';
+            
+            // Perform search
+            fetch('/api/search', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({
+                    query: query,
+                    engines: engines,
+                    parallel: parallel
+                })
+            })
+            .then(response => response.json())
+            .then(data => {
+                displayResults(data);
+                searchBtn.disabled = false;
+                searchBtn.innerHTML = '🚀 Start Comprehensive Search';
+            })
+            .catch(error => {
+                console.error('Search error:', error);
+                document.getElementById('results-container').innerHTML = '<div class="error">❌ Search failed: ' + error.message + '</div>';
+                searchBtn.disabled = false;
+                searchBtn.innerHTML = '🚀 Start Comprehensive Search';
+            });
+        }
+        
+        function displayResults(results) {
+            const container = document.getElementById('results-container');
+            container.innerHTML = '';
+            
+            for (const [engine, result] of Object.entries(results)) {
+                const panel = document.createElement('div');
+                panel.className = 'result-panel';
+                
+                const header = document.createElement('div');
+                header.className = 'result-header';
+                header.innerHTML = getEngineIcon(engine) + ' ' + engine.toUpperCase() + ' Results';
+                panel.appendChild(header);
+                
+                const content = document.createElement('div');
+                content.className = 'result-content';
+                
+                if (result.success) {
+                    if (result.type === 'list') {
+                        result.data.forEach(item => {
+                            const resultItem = document.createElement('div');
+                            resultItem.className = 'result-item';
+                            resultItem.innerHTML = `
+                                <div class="result-title">${item.title}</div>
+                                <div class="result-url">${item.url}</div>
+                                <div class="result-text">${item.content}</div>
+                            `;
+                            content.appendChild(resultItem);
+                        });
+                    } else {
+                        content.innerHTML = '<div class="result-text">' + result.data + '</div>';
+                    }
+                } else {
+                    content.innerHTML = '<div class="error">❌ ' + result.error + '</div>';
+                }
+                
+                panel.appendChild(content);
+                container.appendChild(panel);
+            }
+        }
+        
+        function getEngineIcon(engine) {
+            switch(engine) {
+                case 'rag': return '📚';
+                case 'tavily': return '🌐';
+                case 'serper': return '🔍';
+                default: return '🔧';
+            }
+        }
+        
+        // Allow Enter key to trigger search
+        document.getElementById('query-input').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter' && e.ctrlKey) {
+                performSearch();
+            }
+        });
+    </script>
+</body>
+</html>
